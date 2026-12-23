@@ -1,0 +1,16 @@
+# OS / Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Sliced / scratch / preview outputs
+*.gcode.3mf
+*_sliced.3mf
+*.gcode
+*.html
+*DRAFT*
+*fit_draft*
+result.json
