@@ -1,6 +1,4 @@
-# Listing 05 — OmniSlot v2 Bells of Steel Glute Roller (3-Row Heavy-Duty Mount)
-
-> **Staging note:** Confirm final wall-mounted fit & load test before publishing to MakerWorld.
+# Listing 06 — OmniSlot v2 Bells of Steel Glute Roller (3-Row Heavy-Duty Mount)
 
 - **Title:** `OmniSlot v2 Bells of Steel Glute Roller Mount — Heavy-Duty 3-Row (OmniWall)`
 - **Subtitle:** `12-hook heavy-duty pair with bed-facing pockets, 8-wall PETG cores, and zero metal hardware`
@@ -8,17 +6,20 @@
 - **License:** `CC BY-SA 4.0`
 - **Tags:** `omniwall`, `bells of steel`, `glute roller`, `nordic`, `home gym`, `heavy duty`, `petg`, `3-row`, `no hardware`, `modular`
 
-## Files to Upload
+## Photos to Upload (`docs/photos/`)
+1. `docs/photos/glute_roller_loaded.jpg` *(cover)*
+2. `docs/photos/omnislot_v2_wall_overview.jpg`
+3. `docs/photos/lat_bar_unloaded.jpg`
 
-- **Primary Print Profile (.3mf plate, 8 parts):** `models/plates/glute_roller_3row_pair.3mf`
-- **Individual Model Files:**
+## Files to Upload
+- **Primary Print Profile (`.gcode.3mf`, 8 parts):** `makerworld/sliced_profiles/glute_roller_3row_pair.gcode.3mf` (source: `models/plates/glute_roller_3row_pair.3mf`)
+- **Raw Model Files:**
   - `models/stl/glute_roller_left_core.stl` · `models/individual/glute_roller_left_core.3mf`
   - `models/stl/glute_roller_right_core.stl` · `models/individual/glute_roller_right_core.3mf`
   - (Pairs with 3-row cheeks `03`/`04` and `2.60 mm` wedge `05` from Listing 01)
 
 ## Print Profile Settings
-
-- **Material:** Generic PETG (strongly recommended — dry before printing)
+- **Material:** Generic PETG (`GFG99`, dried before printing)
 - **Layer height:** `0.10 mm` (`0.20 mm` first layer)
 - **Walls / Infill:**
   - **Roller cores (L & R):** **`8` wall loops, `60%` gyroid infill** (`59.45 cm³` each)
@@ -28,13 +29,16 @@
 
 ## Ready-to-Paste Description
 
-Heavy-duty **3-row (`6` hooks per side / `12` hooks total)** OmniSlot v2 wall mount pair tailored for the **Bells of Steel Glute Roller** (`85 mm` channel, `23 mm` gap, `45 mm` upper plate, `63 mm` wheel clearance, `101.6 mm` / `4"` mount spacing, `3.2 mm` outward offset).
+Part of the **OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System** Collection! Uses the heavy-duty **3-row** variant of the same universal anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt.
 
-- **Bed-facing pocket orientation:** Each roller core is pre-oriented flat on its pocketed shank (`Z=0`) so all three `1.000"`-pitch tenon pockets remain crisp and support-free for reliable cheek seating.
-- **Reinforced `8`-wall / `60%` gyroid cores** with `3-row` anchor cheeks spread cantilever load across 12 OmniWall hooks with zero screws or round-hole pins.
+Wall-mounted and verified for the **Bells of Steel Glute Roller** (`85 mm` channel, `23 mm` gap, `45 mm` upper plate, `63 mm` wheel clearance, `101.6 mm` / `4"` mount spacing, `3.2 mm` outward offset):
+- **12 OmniWall hooks total (`6` per side)** spread cantilever load across 3 vertical slot rows per cheek.
+- **Bed-facing pocket orientation:** each roller core prints flat on its pocketed shank (`Z=0`) so all three `1.000"`-pitch tenon pockets stay crisp and support-free for reliable cheek seating.
+- **Reinforced `8`-wall / `60%` gyroid cores** with zero screws or round-hole pins.
+
+Full pure-Python CAD source: https://github.com/kennethacohen/omniwall-home-gym
 
 ## Assembly Steps
-
 1. Remove the thin build-plate-only support under the `3.2 mm` arm offset on both roller cores and inspect the flat pocketed faces.
 2. Snap one Left and one Right **3-row** anchor cheek into each core (`3` tenons per cheek).
 3. Mount Left and Right assemblies **`4"` (`101.6 mm`) center-to-center** on the OmniWall panel and drive a `2.60 mm` wedge-bolt right through each top horizontal slot until flush.

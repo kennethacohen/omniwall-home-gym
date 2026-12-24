@@ -1,36 +1,23 @@
 # MakerWorld Collection — OmniSlot v2 Home Gym System
 
 **Collection Title:** `OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System`  
-**Recommended License:** **CC BY-SA 4.0** (matches `LICENSE-MODELS` in GitHub; alternative options: `CC BY-NC-SA 4.0` or MakerWorld `Standard Digital File License`)  
+**Recommended License:** **CC BY-SA 4.0** (matches `LICENSE-MODELS` on GitHub)  
 **GitHub Source & CAD:** `https://github.com/kennethacohen/omniwall-home-gym`
 
 ---
 
-## Layout Option: Collection vs. Single Master Listing
+## Collection Structure (7 Independent Searchable Models)
 
-This folder is structured for **6 separate searchable listings grouped into one MakerWorld Collection**, which maximizes discovery for specific gym gear searches (`"REP Ares"`, `"Darko Shorty"`, `"Bells of Steel"`, `"Glute Roller"`, `"OmniWall"`, `"Barbell Jack"`).
+Every piece is published as its **own searchable MakerWorld model** so gym owners searching for specific equipment (`"REP Ares"`, `"Darko Shorty"`, `"Lat Pulldown"`, `"Bells of Steel"`, `"Glute Roller"`, `"REP Genesis"`, `"OmniWall"`) find the exact mount they need — all grouped into this single **OmniSlot v2** Collection because they share the same universal anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt.
 
-- **If you prefer one master listing instead:** combine the plates from `models/plates/*.3mf` into a single MakerWorld model with multiple named print profiles (`01 Wedge Fit Test`, `02 Dual-Bay D-Ring Hook`, `03 5-Carabiner Hook`, `04 Lat & Darko Shorty Cradles`, `05 Glute Roller 3-Row`, `06 REP Barbell Jack`) and merge the descriptions below into tabs/sections.
+| # | Listing File | Primary Print Profile (`.gcode.3mf`, sliced locally) | Hero Photos (`docs/photos/`) |
+| :---: | :--- | :--- | :--- |
+| 1 | [01_universal_base_and_wedge_fit_test.md](01_universal_base_and_wedge_fit_test.md) | `wedge_fit_test_pair.gcode.3mf` | `omnislot_v2_wall_overview.jpg`, `d_ring_hook_unloaded.jpg`, `darko_shorty_unloaded.jpg` |
+| 2 | [02_dual_bay_d_ring_hook.md](02_dual_bay_d_ring_hook.md) | `d_ring_dual_bay_hook.gcode.3mf` | `d_ring_hook_loaded.jpg`, `d_ring_hook_unloaded.jpg`, `omnislot_v2_wall_overview.jpg` |
+| 3 | [03_5_carabiner_hook_rep_ares.md](03_5_carabiner_hook_rep_ares.md) | `carabiner_hook_single.gcode.3mf` + `carabiner_hook_pair.gcode.3mf` | `carabiner_hook_loaded_5x.jpg`, `carabiner_hook_divots_closeup.jpg`, `omnislot_v2_wall_overview.jpg` |
+| 4 | [04_lat_bar_cradle_pair.md](04_lat_bar_cradle_pair.md) | `lat_bar_cradle_pair.gcode.3mf` | `lat_bar_loaded.jpg`, `lat_bar_unloaded.jpg`, `omnislot_v2_wall_overview.jpg` |
+| 5 | [05_darko_shorty_cradle_pair.md](05_darko_shorty_cradle_pair.md) | `darko_shorty_cradle_pair.gcode.3mf` | `darko_shorty_loaded.jpg`, `darko_shorty_unloaded.jpg`, `omnislot_v2_wall_overview.jpg` |
+| 6 | [06_bells_of_steel_glute_roller_3row.md](06_bells_of_steel_glute_roller_3row.md) | `glute_roller_3row_pair.gcode.3mf` | `glute_roller_loaded.jpg`, `omnislot_v2_wall_overview.jpg`, `lat_bar_unloaded.jpg` |
+| 7 | [07_rep_genesis_barbell_jack_pair.md](07_rep_genesis_barbell_jack_pair.md) | `rep_barbell_jack_pair.gcode.3mf` | `rep_genesis_jack_loaded.jpg`, `omnislot_v2_wall_overview.jpg`, `lat_bar_unloaded.jpg` |
 
-## Recommended Upload Order
-
-1. [01_universal_base_and_wedge_fit_test.md](01_universal_base_and_wedge_fit_test.md) — Core base parts + quick wedge fit test
-2. [02_dual_bay_d_ring_hook.md](02_dual_bay_d_ring_hook.md) — Flagship 2-row dual-bay hook (zero supports)
-3. [03_5_carabiner_hook_rep_ares.md](03_5_carabiner_hook_rep_ares.md) — High-demand REP Ares 2.0 / DIN 5299C hook (zero supports)
-4. [04_lat_and_darko_shorty_bar_cradles.md](04_lat_and_darko_shorty_bar_cradles.md) — Lat pulldown + Darko Shorty bar cradles (zero supports)
-5. [05_bells_of_steel_glute_roller_3row.md](05_bells_of_steel_glute_roller_3row.md) — Heavy-duty 3-row mount (**confirm ready before publishing**)
-6. [06_rep_barbell_jack_pair.md](06_rep_barbell_jack_pair.md) — Paired barbell jack shelves (**fit-verification pending before publishing**)
-
-## Real-Photo Checklist (Required Before Clicking Publish)
-
-MakerWorld requires real photos of printed parts for published models and print profiles. Recommended shots per listing:
-
-- **Hero shot:** Installed on the OmniWall panel holding its actual gym attachment (straight-on or 3/4 angle, clean lighting).
-- **Wedge-lock close-up:** Top horizontal `8.30°` cam-clamp wedge-bolt seated flush in the H-slot (great trust builder for OmniWall users!).
-- **Exploded parts shot:** Core + left cheek + right cheek + wedge laid out beside each other on a table or mat.
-- **Fit check / clearance shot:** Showing bar/carabiner/jack clearance from the wall (especially the `13 mm` clearance on D-ring Bay 1 and the `1-dot` mark on the `2.40 mm` wedge).
-- **Print-plate screenshot:** Optional supplemental screenshot from Bambu Studio showing flat orientation and zero supports (or build-plate-only supports on Glute Roller offset).
-
-## Note on Uploading `.3mf` vs `.gcode.3mf`
-
-MakerWorld print profiles accept sliced `.3mf` files generated by Bambu Studio directly from `models/plates/*.3mf` (or you can open each `.3mf` in Bambu Studio, verify the filament color/AMS slot, slice, and upload as a Print Profile). All plates embed `filament_ids: ["GFG99"]` (`Generic PETG @BBL A1`) and `OmniWall 0.10 Satin PETG @BBL A1` settings.
+*(Sliced `.gcode.3mf` Print Profiles live locally in `makerworld/sliced_profiles/` and are gitignored so the GitHub repo stays compact. All source `.3mf` plates and `.stl` files live in `models/`.)*

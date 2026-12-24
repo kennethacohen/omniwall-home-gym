@@ -2,6 +2,8 @@
 
 A **slot-only, zero-hardware, 3D-printable PETG storage system** built specifically for **18-gauge (`~1.20–1.70 mm` powder-coated) OmniWall** steel panels with `1.000"` (`25.4 mm`) vertical/horizontal slot spacing.
 
+![OmniSlot v2 modular mounts installed on an OmniWall home gym panel](docs/photos/omnislot_v2_wall_overview.jpg)
+
 Every mount in the OmniSlot v2 ecosystem shares the same universal interlocking interface:
 
 - **Zero round-hole pins** — avoids the tight tolerance failures and snapping prongs of printed pegboard pins.
@@ -10,6 +12,18 @@ Every mount in the OmniSlot v2 ecosystem shares the same universal interlocking 
 - **Continuous-filament flat-printed strength** — every hook, tenon, pocket, and load-bearing arm prints flat on its side so continuous PETG perimeters run straight through the load path.
 - **Self-locking `8.30°` horizontal cam-clamp wedge-bolt** — slides horizontally across the top OmniWall H-slot (`Y = +38.10 mm`) to pull the mount dead flush against `1.20–1.70 mm` coated steel with zero rock or rattle.
 - **100% pure Python 3 stdlib CAD** — regenerate every `.3mf` plate, individual `.3mf`, and flat-on-bed binary `.stl` with zero `pip` installs or external CAD licenses.
+
+---
+
+## Wall-Mounted Photo Gallery
+
+| 5-Carabiner Hook (REP Ares 2.0 / DIN 5299C) | Dual-Bay D-Ring / Cable Attachment Hook |
+| :---: | :---: |
+| ![5-Carabiner Hook loaded with 5 snap hooks](docs/photos/carabiner_hook_loaded_5x.jpg) | ![Dual-Bay D-Ring Hook loaded with D-handles](docs/photos/d_ring_hook_loaded.jpg) |
+| **Darko Shorty Bar Cradles (Left & Right)** | **Lat Pulldown Bar Cradles** |
+| ![Darko Shorty bar seated in arched OmniSlot v2 cradles](docs/photos/darko_shorty_loaded.jpg) | ![Lat pulldown bar seated in OmniSlot v2 cradles](docs/photos/lat_bar_loaded.jpg) |
+| **Bells of Steel Glute Roller (3-Row Heavy-Duty)** | **REP × Kleva Genesis Barbell Jack Pair** |
+| ![Bells of Steel Glute Roller on 3-row OmniSlot v2 mounts](docs/photos/glute_roller_loaded.jpg) | ![REP x Kleva Genesis Barbell Jack on OmniSlot v2 shelves](docs/photos/rep_genesis_jack_loaded.jpg) |
 
 ---
 
@@ -22,9 +36,10 @@ All plates are laid out for a **256 × 256 mm** build plate (Bambu Lab A1 / P1S 
 | **Universal Base & Wedge Fit Test** | [wedge_fit_test_pair.3mf](models/plates/wedge_fit_test_pair.3mf) (2 parts) | Cheeks (2-row): [01 L](models/stl/01_anchor_cheek_2row_left.stl) · [02 R](models/stl/02_anchor_cheek_2row_right.stl) ([3mf L](models/individual/01_anchor_cheek_2row_left.3mf) / [R](models/individual/02_anchor_cheek_2row_right.3mf))<br>Cheeks (3-row): [03 L](models/stl/03_anchor_cheek_3row_left.stl) · [04 R](models/stl/04_anchor_cheek_3row_right.stl) ([3mf L](models/individual/03_anchor_cheek_3row_left.3mf) / [R](models/individual/04_anchor_cheek_3row_right.3mf))<br>Wedges: [05 2.60 mm](models/stl/05_wedge_bolt_260_standard.stl) · [06 2.40 mm 1-dot](models/stl/06_wedge_bolt_240_tight_1dot.stl) ([3mf 2.60](models/individual/05_wedge_bolt_260_standard.3mf) / [2.40](models/individual/06_wedge_bolt_240_tight_1dot.3mf)) | Shared across every attachment. `2-row` = 4× `2.60 mm` V-hooks (`7.26 cm³`/cheek); `3-row` = 6× V-hooks (`9.99 cm³`/cheek). Print the wedge fit test first to confirm `2.60 mm` vs `2.40 mm` (1 tactile dot) for your panel's powder coat. |
 | **Dual-Bay D-Ring / Cable Attachment & Bar Hook** | [d_ring_dual_bay_hook.3mf](models/plates/d_ring_dual_bay_hook.3mf) (4 parts) | [d_ring_dual_bay_core.3mf](models/individual/d_ring_dual_bay_core.3mf) · [d_ring_dual_bay_core.stl](models/stl/d_ring_dual_bay_core.stl) | `92.5 mm` forward reach (`30.21 cm³` core). Bay 1 (`Z=29 mm`) holds a `Ø32 mm` Lat/Longy bar with `1.0 mm` backblock clearance (`13.0 mm` wall clearance), or hangs two `Ø32 mm` D-handles with a `4.0 mm` air gap (`Z=29` / `Z=65 mm`). Zero supports. |
 | **5-Carabiner Hook (REP Ares 2.0 / DIN 5299C)** | [carabiner_hook_single.3mf](models/plates/carabiner_hook_single.3mf) (5 parts incl. `2.40 mm` alt)<br>[carabiner_hook_pair.3mf](models/plates/carabiner_hook_pair.3mf) (9 parts = 2 mounts + spare `2.40 mm`) | [carabiner_hook_core.3mf](models/individual/carabiner_hook_core.3mf) · [carabiner_hook_core.stl](models/stl/carabiner_hook_core.stl) | `102.5 mm` reach (`41.37 cm³` core, `57.14 cm³` per 4-part mount). `16.0 mm` shank beveled down to an `11.2 mm` top crown (`2.40 mm` 45° chamfers) with 5 subtle `1.0 mm` circular-arc carabiner divots and `R=5.5 mm` nose. Zero supports. |
-| **Lat Pulldown & Darko Shorty Bar Cradles** | [lat_bar_cradle_pair.3mf](models/plates/lat_bar_cradle_pair.3mf) (8 parts)<br>[darko_shorty_cradle_pair.3mf](models/plates/darko_shorty_cradle_pair.3mf) (8 parts)<br>[lat_and_shorty_combo_plate.3mf](models/plates/lat_and_shorty_combo_plate.3mf) (16 parts) | Lat: [lat_bar_cradle_core.3mf](models/individual/lat_bar_cradle_core.3mf) · [lat_bar_cradle_core.stl](models/stl/lat_bar_cradle_core.stl)<br>Shorty: [left.3mf](models/individual/darko_shorty_left_core.3mf) / [left.stl](models/stl/darko_shorty_left_core.stl) · [right.3mf](models/individual/darko_shorty_right_core.3mf) / [right.stl](models/stl/darko_shorty_right_core.stl) | Single-seat drop-in bar cradles (`Lat`: `71.0 mm` reach, `29.60 cm³`; `Darko Shorty`: `51.5 mm` reach, `26.43 cm³`, handed arched beds matched to bar curvature). Install Shorty `left` on the left side and `right` on the right (as viewed from the room). Zero supports. |
+| **Lat Pulldown Bar Cradle Pair** | [lat_bar_cradle_pair.3mf](models/plates/lat_bar_cradle_pair.3mf) (8 parts)<br>[lat_and_shorty_combo_plate.3mf](models/plates/lat_and_shorty_combo_plate.3mf) (16-part combo) | [lat_bar_cradle_core.3mf](models/individual/lat_bar_cradle_core.3mf) · [lat_bar_cradle_core.stl](models/stl/lat_bar_cradle_core.stl) | Single-seat drop-in cradle (`71.0 mm` reach, `29.60 cm³`, `Ø38 mm` radius clearing `Ø32 mm` lat bars). Zero supports. |
+| **Darko Shorty Bar Cradle Pair** | [darko_shorty_cradle_pair.3mf](models/plates/darko_shorty_cradle_pair.3mf) (8 parts)<br>[lat_and_shorty_combo_plate.3mf](models/plates/lat_and_shorty_combo_plate.3mf) (16-part combo) | [left.3mf](models/individual/darko_shorty_left_core.3mf) / [left.stl](models/stl/darko_shorty_left_core.stl) · [right.3mf](models/individual/darko_shorty_right_core.3mf) / [right.stl](models/stl/darko_shorty_right_core.stl) | Handed arched beds (`51.5 mm` reach, `26.43 cm³` each) matched to the Darko Shorty bar curvature. Install `left` on the left side and `right` on the right (facing the OmniWall). Zero supports. |
 | **Bells of Steel Glute Roller (3-Row Heavy-Duty)** | [glute_roller_3row_pair.3mf](models/plates/glute_roller_3row_pair.3mf) (8 parts) | [left.3mf](models/individual/glute_roller_left_core.3mf) / [left.stl](models/stl/glute_roller_left_core.stl) · [right.3mf](models/individual/glute_roller_right_core.3mf) / [right.stl](models/stl/glute_roller_right_core.stl) | Heavy-duty **3-row** mount (`6` hooks per side = `12` total, `101.6 mm` / `4"` C-C spacing, `59.45 cm³`/core, `3.2 mm` outward offset). **Bed-facing pocket orientation:** pockets sit flat on `Z=0` support-free; build-plate-only supports (`normal(auto)`, `35°`) are enabled **only** under the `3.2 mm` stepped offset on the two roller cores. |
-| **REP Barbell Jack (Genesis) Pair** *(Fit-Verification Build)* | [rep_barbell_jack_pair.3mf](models/plates/rep_barbell_jack_pair.3mf) (8 parts) | [rep_barbell_jack_core.3mf](models/individual/rep_barbell_jack_core.3mf) · [rep_barbell_jack_core.stl](models/stl/rep_barbell_jack_core.stl) | Paired drop-in shelves (`104.5 mm` reach, `38.11 cm³`/core, `152.4 mm` / `6"` C-C pitch, `10.08 mm` minimum seat thickness). **Fit-verification note:** default geometry assumes `2.5"` landing depth, `7.5"` width, `13 cm` flare — verify fit on your jack or pass custom measurements via `scripts/build_rep_jack.py`. Zero supports. |
+| **REP × Kleva Genesis Barbell Jack Pair** | [rep_barbell_jack_pair.3mf](models/plates/rep_barbell_jack_pair.3mf) (8 parts) | [rep_barbell_jack_core.3mf](models/individual/rep_barbell_jack_core.3mf) · [rep_barbell_jack_core.stl](models/stl/rep_barbell_jack_core.stl) | Paired drop-in shelves (`104.5 mm` reach, `38.11 cm³`/core, `152.4 mm` / `6"` C-C pitch, `10.08 mm` minimum seat thickness). Sized for `2.5"` landing depth, `7.5"` width, `13 cm` flare — pass custom dimensions via `scripts/build_rep_jack.py` for other jacks. Zero supports. |
 
 ---
 
@@ -79,9 +94,9 @@ To design your own OmniSlot v2 attachment, pass a 2D protruding CCW profile star
 
 ---
 
-## MakerWorld Staging
+## MakerWorld Collection Staging
 
-Ready-to-paste MakerWorld Collection overview, titles, tags, descriptions, and upload checklists live in [`makerworld/COLLECTION.md`](makerworld/COLLECTION.md).
+Ready-to-paste copy for all **7 independent searchable listings** in the shared **OmniSlot v2** MakerWorld Collection lives in [`makerworld/COLLECTION.md`](makerworld/COLLECTION.md).
 
 ---
 
