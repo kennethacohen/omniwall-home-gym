@@ -1,10 +1,10 @@
-# Listing 03 — OmniWall 5-Carabiner Hook (REP Ares 2.0)
+# Listing 03 — OmniWall 5-Carabiner Hook
 
-- **Title:** `OmniWall 5-Carabiner Hook (REP Ares 2.0)`
+- **Title:** `OmniWall 5-Carabiner Hook`
 - **Subtitle:** `Single or pair plate — beveled 11.2 mm crown with 5 subtle divots, zero pins, zero hardware, zero supports`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
-- **Tags:** `omniwall`, `rep ares`, `carabiner`, `snap hook`, `din 5299c`, `home gym`, `cable machine`, `petg`, `no supports`, `modular`
+- **Tags:** `omniwall`, `gym storage`, `carabiner`, `snap hook`, `din 5299c`, `home gym`, `cable machine`, `petg`, `no supports`, `modular`
 
 ## Photos to Upload (`docs/photos/`)
 1. `docs/photos/carabiner_hook_loaded_5x.jpg` *(cover)*
@@ -27,7 +27,7 @@
 
 Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
 
-Dedicated **5-carabiner wall hook** sized cleanly for **REP Ares 2.0 / DIN 5299C** snap hooks and cable-machine carabiners:
+Dedicated **5-carabiner wall hook** sized cleanly for **DIN 5299C** snap hooks and cable-machine carabiners:
 - **5 subtle circular-arc divots** (`1.0 mm` deep along a `70 mm` sloped saddle) keep carabiners neatly spaced and quiet instead of sliding together.
 - **Tapered `11.2 mm` resting crown** (`2.40 mm` 45° chamfers on a `16.0 mm` shank) clears compact snap-hook gates cleanly.
 - **`102.5 mm` reach**, `R=8.0 mm` rear fillet, `R=5.5 mm` upturned nose, and `14.88 mm` minimum vertical section thickness.

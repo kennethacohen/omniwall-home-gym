@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OmniWall Single-Seat Bar Cradles: Lat Pulldown Bar & Darko Shorty Bar.
+"""OmniWall Single-Seat Bar Cradles: Lat Pulldown Bar & Darko Shorty/Longy Bars.
 
 Generates:
   - Individual .3mf + .stl:
@@ -8,7 +8,7 @@ Generates:
       * darko_shorty_right_core
   - Ready-to-print plates (models/plates/):
       * lat_bar_cradle_pair.3mf          (2x Lat Bar mounts, 8 parts)
-      * darko_shorty_cradle_pair.3mf     (Left + Right arched Darko Shorty mounts, 8 parts)
+      * darko_shorty_cradle_pair.3mf     (Left + Right arched Darko Shorty/Longy mounts, 8 parts)
       * lat_and_shorty_combo_plate.3mf   (all 4 mounts on one 256x256 mm plate, 16 parts)
 """
 
@@ -27,7 +27,7 @@ import omniwall_base as base  # noqa: E402
 
 TYPES = ("lat_bar", "darko_shorty")
 
-# Subtle arch matched to Darko Shorty bar curvature (mm).
+# Subtle arch matched to Darko Shorty/Longy bar curvature (mm).
 # X is positive to the right as viewed from the room.
 HALF_SPAN = 152.4
 CURVE = 0.16 / (2 * HALF_SPAN)
@@ -90,7 +90,7 @@ def main() -> None:
     base.PLATES_DIR.mkdir(parents=True, exist_ok=True)
     base.STL_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("\n=== OmniWall Lat Pulldown & Darko Shorty Bar Holders Validation ===")
+    print("\n=== OmniWall Lat Pulldown & Darko Shorty/Longy Bar Holders Validation ===")
     left = base.build_anchor_cheek_left()
     right = left.mirrored_x()
     wedge_260 = base.build_horizontal_wedge_bolt(base.WEDGE_BLADE_STD, tactile_dots=0)
@@ -110,7 +110,7 @@ def main() -> None:
             else:
                 stem = "darko_shorty_left_core" if side == 1 else "darko_shorty_right_core"
                 side_label = "Left" if side == 1 else "Right"
-                title = f"OmniWall - Darko Shorty Bar Cradle Core ({side_label})"
+                title = f"OmniWall - Darko Shorty/Longy Bar Cradle Core ({side_label})"
 
             base.verify_base_and_core(core, ym, zm, left, right, wedge_260, wedge_240, core_label=stem)
 
@@ -136,7 +136,7 @@ def main() -> None:
         plate_title = (
             "OmniWall - Lat Pulldown Bar Cradle Pair (2 Mounts)"
             if kind == "lat_bar"
-            else "OmniWall - Darko Shorty Bar Cradle Pair (Left + Right)"
+            else "OmniWall - Darko Shorty/Longy Bar Cradle Pair (Left + Right)"
         )
         outputs.append((str(base.PLATES_DIR / plate_name), plate_title, pair_specs, base.peg_meta()))
 
@@ -163,7 +163,7 @@ def main() -> None:
     base.check_and_write_3mfs(
         [(
             str(base.PLATES_DIR / "lat_and_shorty_combo_plate.3mf"),
-            "OmniWall - Lat Pulldown & Darko Shorty Combo Plate (4 Mounts)",
+            "OmniWall - Lat Pulldown & Darko Shorty/Longy Combo Plate (4 Mounts)",
             combo_specs,
             base.peg_meta(),
         )],

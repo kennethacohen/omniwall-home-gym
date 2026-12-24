@@ -3,7 +3,7 @@
 
 Zero round-hole pins, zero supports, continuous-filament PETG construction.
 Shared anchor interface across all OmniWall home gym attachments (D-rings, carabiner
-hooks, lat bar cradles, Darko Shorty cradles, and heavy-duty 3-row mounts):
+hooks, lat bar cradles, Darko Shorty/Longy cradles, and heavy-duty 3-row mounts):
   - Twin left/right anchor cheeks with 2*rows integral 2.60 mm vertical-slot hooks
     on exact 1.000" (25.400 mm) pitch (X = +-12.70 mm, rows at 0, +25.4, ...).
   - Matching 1.000"-pitch inner tenons (14.00 x 7.00 mm, R=1.50, 0.12 mm/side)

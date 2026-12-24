@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OmniWall 5-Carabiner Hook (REP Ares 2.0 / DIN 5299C snap hooks).
+"""OmniWall 5-Carabiner Hook (DIN 5299C snap hooks).
 
 Built on the reusable OmniWall universal modular base (omniwall_base.py):
   - Twin 2-row anchor cheeks (4x 2.60 mm vertical-slot hooks, 1.000" tenon pitch)
@@ -367,7 +367,7 @@ def main() -> None:
     PLATES_DIR.mkdir(parents=True, exist_ok=True)
     STL_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("\n=== OmniWall 5-Carabiner Hook (REP Ares 2.0 / DIN 5299C) Validation ===")
+    print("\n=== OmniWall 5-Carabiner Hook (DIN 5299C) Validation ===")
     asm = build_assembly()
     verify_carabiner_hook(asm)
 
@@ -400,7 +400,7 @@ def main() -> None:
     outputs = [
         (
             str(INDIVIDUAL_DIR / f"{CORE_LABEL}.3mf"),
-            "OmniWall - Carabiner Hook Core (Single, 5x REP Ares 2.0 / DIN 5299C)",
+            "OmniWall - Carabiner Hook Core (Single, 5x DIN 5299C)",
             [ObjectSpec(CORE_LABEL, m["core"], peg_meta(), [(128.0, 128.0, CORE_HALF_W)])],
             peg_meta(),
         ),
