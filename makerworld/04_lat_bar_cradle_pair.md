@@ -28,18 +28,8 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+A clean pair of drop-in cradles for storing a lat pulldown bar tight against an OmniWall panel. The deep U-shaped pocket easily clears thick knurled cable bars straight from above, and the short projection keeps the bar from sticking way out into your gym space.
 
-Single-seat drop-in wall cradle pair designed for **Lat Pulldown bars**:
-- **Deep `Ø38 mm` drop-in radius** clears `Ø32 mm` knurled cable bars cleanly straight from above.
-- **Compact `71.0 mm` forward reach** keeps bars tucked tight to your OmniWall panel.
-- **Zero pins, zero screws, zero supports** — prints flat with continuous PETG perimeters through the load path.
+Mount the two holders at whatever width works best for your bar, snap the cheeks onto each cradle, and slide the top wedges right until they snug up against the steel. Prints flat in PETG with no supports and no extra hardware.
 
-Full pure-Python CAD source: https://github.com/kennethacohen/omniwall-home-gym
-
-## Assembly Steps
-1. Snap Left and Right 2-row anchor cheeks into each cradle core.
-2. Mount the pair horizontally at your desired whole-inch OmniWall spacing.
-3. Slide a `2.60 mm` wedge-bolt right through each top horizontal slot until firm and flush.
-
-*Safety note: Always test-load mounted pairs low over padding before storing heavy metal bars.*
+More matching attachments in the [OmniWall Home Gym Mounts](https://makerworld.com/en/collections/45473017-omniwall-home-gym-mounts) collection, with source files on [GitHub](https://github.com/kennethacohen/omniwall-home-gym).

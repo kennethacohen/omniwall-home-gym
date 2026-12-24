@@ -1,6 +1,7 @@
 # MakerWorld Collection — OmniWall Home Gym Mounts
 
 **Collection Title:** `OmniWall Home Gym Mounts`  
+**Collection Description:** `3D-printed home gym mounts for OmniWall panels. No screws or pegboard pins needed. Source: https://github.com/kennethacohen/omniwall-home-gym`  
 **Recommended License:** **CC BY-SA 4.0** (matches `LICENSE-MODELS` on GitHub)  
 **GitHub Source & CAD:** `https://github.com/kennethacohen/omniwall-home-gym`
 

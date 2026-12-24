@@ -33,18 +33,10 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniWall Home Gym Mounts** Collection! Uses the heavy-duty **3-row** variant of the same universal anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt.
+Heavy-duty wall hangers sized for the Bells of Steel Glute Roller. Because the roller is heavier than typical cable handles, these use taller 3-row cheeks (6 hooks per side) and thicker PETG walls so the weight spreads cleanly across the panel without needing screws.
 
-Wall-mounted and verified for the **Bells of Steel Glute Roller** (`85 mm` channel, `23 mm` gap, `45 mm` upper plate, `63 mm` wheel clearance, `101.6 mm` / `4"` mount spacing, `3.2 mm` outward offset):
-- **12 OmniWall hooks total (`6` per side)** spread cantilever load across 3 vertical slot rows per cheek.
-- **Bed-facing pocket orientation:** each roller core prints flat on its pocketed shank (`Z=0`) so all three `1.000"`-pitch tenon pockets stay crisp and support-free for reliable cheek seating.
-- **Reinforced `8`-wall / `60%` gyroid cores** with zero screws or round-hole pins.
+Space the left and right mounts 4 inches apart center-to-center on your OmniWall, then lock both in with the top wedges.
 
-Full pure-Python CAD source: https://github.com/kennethacohen/omniwall-home-gym
+Printing note: unlike the smaller hooks in the collection, the two main roller arms need build-plate-only supports under their stepped side offset (already set up in the print profile). The cheeks and wedges still print support-free. Use dry PETG and test-load low over padding before hanging it at full height.
 
-## Assembly Steps
-1. Remove the thin build-plate-only support under the `3.2 mm` arm offset on both roller cores and inspect the flat pocketed faces.
-2. Snap one Left and one Right **3-row** anchor cheek into each core (`3` tenons per cheek).
-3. Mount Left and Right assemblies **`4"` (`101.6 mm`) center-to-center** on the OmniWall panel and drive a `2.60 mm` wedge-bolt right through each top horizontal slot until flush.
-
-*Safety note: Always test-load low over padding before mounting heavy gym attachments.*
+See the rest of the [OmniWall Home Gym Mounts](https://makerworld.com/en/collections/45473017-omniwall-home-gym-mounts) collection or grab the CAD files on [GitHub](https://github.com/kennethacohen/omniwall-home-gym).

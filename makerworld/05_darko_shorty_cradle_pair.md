@@ -30,19 +30,8 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+Low-profile wall cradles shaped for the Darko Shorty and Longy bars. The seats have a slight arch to match the gentle curve of the bars so they sit level without rocking, and they hug the OmniWall panel pretty closely.
 
-Low-profile handed cradle pair tailored for the **Darko Shorty / Longy bars**:
-- **Subtly arched beds** match the gentle curvature of both the Darko Shorty and Longy bars so they rest flush across both cradles without rocking.
-- **Ultra-compact `51.5 mm` reach** hugs the OmniWall panel cleanly.
-- **Handed left & right cores:** install `darko_shorty_left_core` on the left and `darko_shorty_right_core` on the right (as viewed facing the OmniWall).
-- **Zero pins, zero screws, zero supports** — continuous flat-printed PETG strength with the `8.30°` horizontal cam-clamp wedge-bolt.
+One quick note when assembling: the two cradles are handed, so put the left core on the left and the right core on the right as you face the wall. Space them out to match your panel slots, click the cheeks into place, and lock each one with its top wedge.
 
-Full pure-Python CAD source: https://github.com/kennethacohen/omniwall-home-gym
-
-## Assembly Steps
-1. Snap Left and Right 2-row anchor cheeks into each handed cradle core.
-2. Mount `left` on the left side and `right` on the right side (facing the panel) at your desired whole-inch OmniWall spacing.
-3. Slide a `2.60 mm` wedge-bolt right through each top horizontal slot until firm and flush.
-
-*Safety note: Always test-load mounted pairs low over padding before storing heavy metal bars.*
+Prints flat in PETG without supports. Part of my [OmniWall Home Gym Mounts](https://makerworld.com/en/collections/45473017-omniwall-home-gym-mounts) collection ([GitHub source](https://github.com/kennethacohen/omniwall-home-gym)).

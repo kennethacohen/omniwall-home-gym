@@ -1,7 +1,7 @@
 # Listing 01 — OmniWall Modular Mounting Base & Wedge Fit Test
 
 - **Title:** `OmniWall Modular Mounting Base & Wedge Fit Test`
-- **Subtitle:** `Tool-free, screw-free, pin-free modular anchor system for 18-ga OmniWall panels — test your powder-coat fit first!`
+- **Subtitle:** `Tool-free, screw-free, pin-free modular anchor system for 18-ga OmniWall panels — test your powder-coat fit first`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
 - **Tags:** `omniwall`, `home gym`, `gym storage`, `pegboard`, `petg`, `modular`, `zero hardware`, `no supports`, `wedge lock`, `fit test`
@@ -33,19 +33,10 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniWall Home Gym Mounts** Collection! Every attachment in the collection uses these exact same universal anchor cheeks and horizontal cam-clamp wedge-bolts.
+If you're printing any of the mounts from the [OmniWall Home Gym Mounts](https://makerworld.com/en/collections/45473017-omniwall-home-gym-mounts) collection, start here. This is a quick 30-minute test print with both wedge sizes so you can see which one fits your panel's powder coat best before printing a full rack of hooks.
 
-This is a **zero-pin, zero-screw, zero-support** modular mounting system designed for **18-gauge (`1.20–1.70 mm` powder-coated) OmniWall** steel panels with `1.000"` (`25.4 mm`) slot spacing.
+Everything in the collection mounts the same way: two side cheeks snap onto the hook body, hook into the OmniWall slots, and lock tight with a sliding top wedge. No screws, no fragile pegboard pins, and no supports.
 
-Instead of fragile round-hole pegboard pins or screws, every mount in the collection uses:
-- **Twin flat-printed anchor cheeks** (`2-row` = 4 V-hooks, `3-row` = 6 V-hooks) with continuous PETG perimeters along the load path
-- **An `8.30°` horizontal cam-clamp wedge-bolt** that slides through the top horizontal OmniWall slot (`Y = +38.10 mm`) to pull the mount dead flush with zero wobble
+The plate includes the standard 2.60 mm wedge and a slightly thinner 2.40 mm version (marked with a small dot on the front) in case your panel has thicker paint. I've also included the individual 2-row and 3-row cheeks and wedges as raw STLs if you want to design your own attachments. Print in PETG rather than PLA so the hooks hold up under weight.
 
-Use this **Wedge Fit Test** to check whether your panel's powder coat prefers the standard **`2.60 mm`** wedge (no dot) or the tight-coat **`2.40 mm`** wedge (`1` recessed tactile dot on the face).
-
-The 2-row and 3-row cheeks + wedges are also provided individually for building custom attachments — full pure-Python stdlib CAD source is available on GitHub: https://github.com/kennethacohen/omniwall-home-gym
-
-## Assembly Steps
-1. Snap one Left and one Right anchor cheek into any attachment core's `1.000"`-pitch pockets.
-2. Hook all vertical V-hooks into adjacent OmniWall vertical slot columns and drop fully onto the slot bottoms.
-3. Insert the wedge-bolt from the left through the top H-slot and slide right until firm and flush.
+Source files and code: [github.com/kennethacohen/omniwall-home-gym](https://github.com/kennethacohen/omniwall-home-gym)

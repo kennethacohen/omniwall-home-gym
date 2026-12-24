@@ -29,19 +29,8 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+Built to keep five cable-machine carabiners (standard DIN 5299C snap hooks) lined up neatly on your OmniWall instead of tossed in a bin. Five shallow notches along the top keep them spaced out so they don't slide together or rattle, and the beveled top edge clears smaller carabiner gates cleanly.
 
-Dedicated **5-carabiner wall hook** sized cleanly for **DIN 5299C** snap hooks and cable-machine carabiners:
-- **5 subtle circular-arc divots** (`1.0 mm` deep along a `70 mm` sloped saddle) keep carabiners neatly spaced and quiet instead of sliding together.
-- **Tapered `11.2 mm` resting crown** (`2.40 mm` 45° chamfers on a `16.0 mm` shank) clears compact snap-hook gates cleanly.
-- **`102.5 mm` reach**, `R=8.0 mm` rear fillet, `R=5.5 mm` upturned nose, and `14.88 mm` minimum vertical section thickness.
-- **Includes both `2.60 mm` standard and `2.40 mm` (1-dot) tight-coat wedge-bolts** on both plates.
+There are two print profiles included depending on how many you need: a single hook (5 carabiners) or a pair (10 carabiners). Both plates include the standard wedge and a slightly thinner 1-dot spare for thicker powder-coated panels.
 
-Full pure-Python CAD source: https://github.com/kennethacohen/omniwall-home-gym
-
-## Assembly Steps
-1. Snap Left and Right 2-row anchor cheeks into the carabiner hook core pockets.
-2. Hang all 4 vertical V-hooks into two adjacent `1.000"` OmniWall slot columns and drop downward.
-3. Slide the `2.60 mm` wedge-bolt right through the top horizontal slot until flush (use the `2.40 mm` 1-dot wedge if thick powder coat binds).
-
-*Safety note: Always test-load low over padding before loading metal hardware.*
+Prints in PETG with zero supports. Snap the side cheeks onto the hook, hang it on the wall, and push the top wedge right to lock it down. Part of the [OmniWall Home Gym Mounts](https://makerworld.com/en/collections/45473017-omniwall-home-gym-mounts) set — full source on [GitHub](https://github.com/kennethacohen/omniwall-home-gym).

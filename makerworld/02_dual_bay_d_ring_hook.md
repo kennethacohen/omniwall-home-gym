@@ -28,21 +28,10 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+A sturdy two-bay hook for hanging cable handles on an OmniWall panel. It fits two D-handles side by side without them clanging into each other, or a standard cable bar in the back slot.
 
-A compact, heavy-duty **dual-purpose OmniWall hook**:
-- **Hang 2× `Ø32 mm` D-Handles cleanly separated** in Bays #1 and #2 (`Z = 29 mm` / `65 mm`, `4.0 mm` air gap between grips).
-- **Or seat a `Ø32 mm` Lat / Longy bar directly in Bay #1** with `1.0 mm` clearance from the backblock (`13.0 mm` from the steel panel face).
-- **92.5 mm forward reach** with a `+3.8 mm` center divider crest and tall front retaining lip.
-- **Zero round-hole pins, zero screws, zero supports** — continuous flat-printed PETG strength with an `8.30°` horizontal cam-clamp wedge-bolt.
+It uses the same clip-together cheeks and top locking wedge as the rest of my [OmniWall Home Gym Mounts](https://makerworld.com/en/collections/45473017-omniwall-home-gym-mounts), so there's no metal hardware to buy and it doesn't wobble when you grab a handle off the wall.
 
-*Need the `2.40 mm` 1-dot tight-coat wedge for thick powder coat? Grab it from the OmniWall Modular Mounting Base & Wedge Fit Test listing in this collection.*
+Everything prints flat in PETG with no supports. Press the two side pieces onto the hook, drop it into the vertical slots, and slide the top wedge to the right until it sits flush. If your panel has thicker powder coat and the wedge feels tight, grab the thinner 2.40 mm wedge from the Mounting Base & Wedge Fit Test listing.
 
-Full pure-Python CAD source: https://github.com/kennethacohen/omniwall-home-gym
-
-## Assembly Steps
-1. Press the Left and Right 2-row anchor cheeks into the core's twin pockets until flush.
-2. Hang all 4 vertical hooks into two adjacent `1.000"` OmniWall slot columns and seat downward.
-3. Slide the `2.60 mm` wedge-bolt right across the top horizontal slot until firm and flush.
-
-*Safety note: Always test-load low over padding before hanging heavy attachments.*
+CAD and source files are on [GitHub](https://github.com/kennethacohen/omniwall-home-gym).

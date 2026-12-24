@@ -28,16 +28,8 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+Wall shelves made to hold the REP x Kleva Genesis Barbell Jack (broad foot up, handle hanging down). They mount 6 inches apart center-to-center on your OmniWall and give both flat underside pads a solid spot to rest.
 
-Paired drop-in wall shelves wall-mounted and verified for the **REP × Kleva Genesis Barbell Jack** (broad foot up, handle down):
-- **Mount spacing:** `6` whole-inch intervals (**`152.4 mm` / `6.0"` center-to-center**).
-- **Zero pins, zero screws, zero supports** — sturdy `10.08 mm` minimum seat thickness printed flat with continuous PETG perimeters.
-- **Need a custom size for a different barbell jack?** Regenerate a tailored pair using the pure-Python CLI in the GitHub repo (`scripts/build_rep_jack.py`): https://github.com/kennethacohen/omniwall-home-gym
+No pins, screws, or supports needed. Print the full 8-piece plate in PETG, snap the cheeks onto each shelf, hook them into the panel, and slide the wedges right to lock them flush.
 
-## Assembly Steps
-1. Snap Left and Right 2-row anchor cheeks into both jack cores.
-2. Mount the pair **`6"` (`152.4 mm`) center-to-center** on the OmniWall panel, checking both flat underside landing strips sit cleanly on the shelves.
-3. Slide a `2.60 mm` wedge-bolt right through each top horizontal slot until firm and flush.
-
-*Safety note: Always test-load low over padding before full-height storage.*
+If you have a different barbell jack and want to tweak the shelf depth or spacing, the generator script is up on [GitHub](https://github.com/kennethacohen/omniwall-home-gym). You can find the rest of the matching pieces in the [OmniWall Home Gym Mounts](https://makerworld.com/en/collections/45473017-omniwall-home-gym-mounts) collection.
