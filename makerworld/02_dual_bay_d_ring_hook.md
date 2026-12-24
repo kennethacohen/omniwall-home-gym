@@ -1,6 +1,6 @@
-# Listing 02 — OmniSlot v2 Dual-Bay D-Ring & Cable Attachment Hook
+# Listing 02 — OmniWall Dual D-Ring & Cable Attachment Hook
 
-- **Title:** `OmniSlot v2 Dual-Bay D-Ring Hook & Ø32mm Bar Cradle (Zero-Pin OmniWall)`
+- **Title:** `OmniWall Dual D-Ring & Cable Attachment Hook`
 - **Subtitle:** `Holds 2 knurled D-handles separated OR 1 Ø32 mm cable bar — zero pins, zero screws, zero supports`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
@@ -9,7 +9,7 @@
 ## Photos to Upload (`docs/photos/`)
 1. `docs/photos/d_ring_hook_loaded.jpg` *(cover)*
 2. `docs/photos/d_ring_hook_unloaded.jpg`
-3. `docs/photos/omnislot_v2_wall_overview.jpg`
+3. `docs/photos/omniwall_home_gym_overview.jpg`
 
 ## Files to Upload
 - **Primary Print Profile (`.gcode.3mf`):** `makerworld/sliced_profiles/d_ring_dual_bay_hook.gcode.3mf` (source: `models/plates/d_ring_dual_bay_hook.3mf`)
@@ -24,7 +24,7 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
 
 A compact, heavy-duty **dual-purpose OmniWall hook**:
 - **Hang 2× `Ø32 mm` D-Handles cleanly separated** in Bays #1 and #2 (`Z = 29 mm` / `65 mm`, `4.0 mm` air gap between grips).
@@ -32,7 +32,7 @@ A compact, heavy-duty **dual-purpose OmniWall hook**:
 - **92.5 mm forward reach** with a `+3.8 mm` center divider crest and tall front retaining lip.
 - **Zero round-hole pins, zero screws, zero supports** — continuous flat-printed PETG strength with an `8.30°` horizontal cam-clamp wedge-bolt.
 
-*Need the `2.40 mm` 1-dot tight-coat wedge for thick powder coat? Grab it from the OmniSlot v2 Universal Base & Wedge Fit Test listing in this collection.*
+*Need the `2.40 mm` 1-dot tight-coat wedge for thick powder coat? Grab it from the OmniWall Modular Mounting Base & Wedge Fit Test listing in this collection.*
 
 Full pure-Python CAD source: https://github.com/kennethacohen/omniwall-home-gym
 

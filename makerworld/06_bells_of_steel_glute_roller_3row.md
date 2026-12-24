@@ -1,6 +1,6 @@
-# Listing 06 — OmniSlot v2 Bells of Steel Glute Roller (3-Row Heavy-Duty Mount)
+# Listing 06 — OmniWall Bells of Steel Glute Roller Mount
 
-- **Title:** `OmniSlot v2 Bells of Steel Glute Roller Mount — Heavy-Duty 3-Row (OmniWall)`
+- **Title:** `OmniWall Bells of Steel Glute Roller Mount`
 - **Subtitle:** `12-hook heavy-duty pair with bed-facing pockets, 8-wall PETG cores, and zero metal hardware`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
@@ -8,7 +8,7 @@
 
 ## Photos to Upload (`docs/photos/`)
 1. `docs/photos/glute_roller_loaded.jpg` *(cover)*
-2. `docs/photos/omnislot_v2_wall_overview.jpg`
+2. `docs/photos/omniwall_home_gym_overview.jpg`
 3. `docs/photos/lat_bar_unloaded.jpg`
 
 ## Files to Upload
@@ -29,7 +29,7 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System** Collection! Uses the heavy-duty **3-row** variant of the same universal anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt.
+Part of the **OmniWall Home Gym Mounts** Collection! Uses the heavy-duty **3-row** variant of the same universal anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt.
 
 Wall-mounted and verified for the **Bells of Steel Glute Roller** (`85 mm` channel, `23 mm` gap, `45 mm` upper plate, `63 mm` wheel clearance, `101.6 mm` / `4"` mount spacing, `3.2 mm` outward offset):
 - **12 OmniWall hooks total (`6` per side)** spread cantilever load across 3 vertical slot rows per cheek.

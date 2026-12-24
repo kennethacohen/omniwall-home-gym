@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OmniSlot v2 REP x Kleva Genesis Barbell Jack Pair.
+"""OmniWall REP x Kleva Genesis Barbell Jack Mount.
 
 Default dimensions match a centered flare with level shoulders:
   depth = 2.5 in (63.5 mm), width = 7.5 in (190.5 mm), flare = 13.0 cm (130 mm).
@@ -91,7 +91,7 @@ def build_pair(
         if individual_out:
             jobs.append((
                 str(individual_out),
-                "OmniSlot v2 - REP x Kleva Genesis Barbell Jack Core (Single Seat)",
+                "OmniWall - REP x Kleva Genesis Barbell Jack Core (Single Seat)",
                 [base.ObjectSpec("rep_barbell_jack_core", core, base.peg_meta(), [(128.0, 128.0, base.CORE_HALF_W)])],
                 base.peg_meta(),
             ))
@@ -107,7 +107,7 @@ def build_pair(
                     parts.append(base.ObjectSpec(f"{kind}_{i}_{label}", mesh, meta_fn(), [(x, y, h)]))
             jobs.append((
                 str(plate_out),
-                "OmniSlot v2 - REP x Kleva Genesis Barbell Jack Pair",
+                "OmniWall - REP x Kleva Genesis Barbell Jack Pair",
                 parts,
                 base.peg_meta(),
             ))
@@ -120,7 +120,7 @@ def main() -> None:
     base.PLATES_DIR.mkdir(parents=True, exist_ok=True)
     base.STL_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("\n=== OmniSlot v2 REP x Kleva Genesis Barbell Jack Pair Validation ===")
+    print("\n=== OmniWall REP x Kleva Genesis Barbell Jack Mount Validation ===")
     n, a, b = spacing(*DEFAULT_PATCHES)
     assert n == 6 and min(DEFAULT_SHOULDER - a, b - DEFAULT_WIDTH + DEFAULT_SHOULDER) - 8 >= 3
     build_pair(

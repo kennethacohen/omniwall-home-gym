@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild all OmniSlot v2 Home Gym .3MF plates, individual .3MF parts, and binary .STLs.
+"""Rebuild all OmniWall Home Gym .3MF plates, individual .3MF parts, and binary .STLs.
 
 Uses Python 3 standard library only. No pip packages or external slicers required.
 """
@@ -32,7 +32,7 @@ def main() -> None:
     individuals = sorted((REPO_ROOT / "models" / "individual").glob("*.3mf"))
     stls = sorted((REPO_ROOT / "models" / "stl").glob("*.stl"))
 
-    print("\n=== OmniSlot v2 Build Manifest ===")
+    print("\n=== OmniWall Home Gym Build Manifest ===")
     print(f"  Plates (.3mf):      {len(plates)}")
     for p in plates:
         print(f"    - models/plates/{p.name}")

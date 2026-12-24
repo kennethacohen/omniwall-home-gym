@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OmniSlot v2 Single-Seat Bar Cradles: Lat Pulldown Bar & Darko Shorty Bar.
+"""OmniWall Single-Seat Bar Cradles: Lat Pulldown Bar & Darko Shorty Bar.
 
 Generates:
   - Individual .3mf + .stl:
@@ -90,7 +90,7 @@ def main() -> None:
     base.PLATES_DIR.mkdir(parents=True, exist_ok=True)
     base.STL_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("\n=== OmniSlot v2 Lat Pulldown & Darko Shorty Bar Cradles Validation ===")
+    print("\n=== OmniWall Lat Pulldown & Darko Shorty Bar Holders Validation ===")
     left = base.build_anchor_cheek_left()
     right = left.mirrored_x()
     wedge_260 = base.build_horizontal_wedge_bolt(base.WEDGE_BLADE_STD, tactile_dots=0)
@@ -106,11 +106,11 @@ def main() -> None:
             core, ym, zm = cradle(kind, hand)
             if kind == "lat_bar":
                 stem = "lat_bar_cradle_core"
-                title = "OmniSlot v2 - Lat Pulldown Bar Cradle Core"
+                title = "OmniWall - Lat Pulldown Bar Cradle Core"
             else:
                 stem = "darko_shorty_left_core" if side == 1 else "darko_shorty_right_core"
                 side_label = "Left" if side == 1 else "Right"
-                title = f"OmniSlot v2 - Darko Shorty Bar Cradle Core ({side_label})"
+                title = f"OmniWall - Darko Shorty Bar Cradle Core ({side_label})"
 
             base.verify_base_and_core(core, ym, zm, left, right, wedge_260, wedge_240, core_label=stem)
 
@@ -134,9 +134,9 @@ def main() -> None:
 
         plate_name = "lat_bar_cradle_pair.3mf" if kind == "lat_bar" else "darko_shorty_cradle_pair.3mf"
         plate_title = (
-            "OmniSlot v2 - Lat Pulldown Bar Cradle Pair (2 Mounts)"
+            "OmniWall - Lat Pulldown Bar Cradle Pair (2 Mounts)"
             if kind == "lat_bar"
-            else "OmniSlot v2 - Darko Shorty Bar Cradle Pair (Left + Right)"
+            else "OmniWall - Darko Shorty Bar Cradle Pair (Left + Right)"
         )
         outputs.append((str(base.PLATES_DIR / plate_name), plate_title, pair_specs, base.peg_meta()))
 
@@ -163,7 +163,7 @@ def main() -> None:
     base.check_and_write_3mfs(
         [(
             str(base.PLATES_DIR / "lat_and_shorty_combo_plate.3mf"),
-            "OmniSlot v2 - Lat Pulldown & Darko Shorty Combo Plate (4 Mounts)",
+            "OmniWall - Lat Pulldown & Darko Shorty Combo Plate (4 Mounts)",
             combo_specs,
             base.peg_meta(),
         )],

@@ -1,6 +1,6 @@
-# Listing 05 — OmniSlot v2 Darko Shorty Bar Cradle Pair
+# Listing 05 — OmniWall Darko Shorty Bar Holder Pair
 
-- **Title:** `OmniSlot v2 Darko Shorty Bar Cradle Pair (Zero-Pin OmniWall)`
+- **Title:** `OmniWall Darko Shorty Bar Holder Pair`
 - **Subtitle:** `Handed arched drop-in wall cradles matched to the Darko Shorty bar — zero pins, zero screws, zero supports`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
@@ -9,7 +9,7 @@
 ## Photos to Upload (`docs/photos/`)
 1. `docs/photos/darko_shorty_loaded.jpg` *(cover)*
 2. `docs/photos/darko_shorty_unloaded.jpg`
-3. `docs/photos/omnislot_v2_wall_overview.jpg`
+3. `docs/photos/omniwall_home_gym_overview.jpg`
 
 ## Files to Upload
 - **Primary Print Profile (`.gcode.3mf`, 8 parts):** `makerworld/sliced_profiles/darko_shorty_cradle_pair.gcode.3mf` (source: `models/plates/darko_shorty_cradle_pair.3mf`)
@@ -26,7 +26,7 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
 
 Low-profile handed cradle pair tailored specifically for the **Darko Shorty Bar**:
 - **Subtly arched beds** match the gentle curvature of the Darko Shorty bar so it rests flush across both cradles without rocking.

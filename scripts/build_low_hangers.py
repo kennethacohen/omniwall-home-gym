@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Paired drop-in shelves for OmniSlot v2. All dimensions in mm.
+"""Paired drop-in OmniWall shelves. All dimensions in mm.
 
 Jack: broad foot up, handle down. Frame: end plate up, one shelf per rail gap.
 Both need flat steel landing strips. Verify strength and balance separately.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OmniSlot v2 Heavy-Duty 3-Row Mount for Bells of Steel Glute Roller.
+"""OmniWall Heavy-Duty 3-Row Mount for Bells of Steel Glute Roller.
 
 Orientation note:
   Both roller cores are exported rotated 180 deg around X (det=+1) so the flat
@@ -116,7 +116,7 @@ def main() -> None:
     base.PLATES_DIR.mkdir(parents=True, exist_ok=True)
     base.STL_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("\n=== OmniSlot v2 Bells of Steel Glute Roller (3-Row) Validation ===")
+    print("\n=== OmniWall Bells of Steel Glute Roller (3-Row) Validation ===")
     left_print, right_print, cheek, wedge, meta = build_glute_roller()
     print(f"  OK  Bed-facing pocket orientation verified (relief={meta['relief']:.1f} mm upward, margin={meta['margin']:.2f} mm)")
 
@@ -136,8 +136,8 @@ def main() -> None:
 
     indiv_outputs = []
     for stem, title, mesh in [
-        ("glute_roller_left_core", "OmniSlot v2 - Glute Roller 3-Row Left Core (Bed-Facing Pockets)", left_print),
-        ("glute_roller_right_core", "OmniSlot v2 - Glute Roller 3-Row Right Core (Bed-Facing Pockets)", right_print),
+        ("glute_roller_left_core", "OmniWall - Glute Roller 3-Row Left Core (Bed-Facing Pockets)", left_print),
+        ("glute_roller_right_core", "OmniWall - Glute Roller 3-Row Right Core (Bed-Facing Pockets)", right_print),
     ]:
         base.write_binary_stl(base.STL_DIR / f"{stem}.stl", mesh, stem, z_shift=base.CORE_HALF_W)
         print(f"  WROTE models/stl/{stem}.stl")
@@ -162,7 +162,7 @@ def main() -> None:
     base.check_and_write_3mfs(
         indiv_outputs + [(
             str(base.PLATES_DIR / "glute_roller_3row_pair.3mf"),
-            "OmniSlot v2 - Bells of Steel Glute Roller 3-Row Mount Pair (Bed-Facing Pockets)",
+            "OmniWall - Bells of Steel Glute Roller 3-Row Mount Pair (Bed-Facing Pockets)",
             plate_parts,
             plate_default,
         )],

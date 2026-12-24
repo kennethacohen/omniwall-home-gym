@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""OmniSlot v2 5-Carabiner Hook (REP Ares 2.0 / DIN 5299C snap hooks).
+"""OmniWall 5-Carabiner Hook (REP Ares 2.0 / DIN 5299C snap hooks).
 
-Built on the reusable OmniSlot v2 universal modular base (omniwall_base.py):
+Built on the reusable OmniWall universal modular base (omniwall_base.py):
   - Twin 2-row anchor cheeks (4x 2.60 mm vertical-slot hooks, 1.000" tenon pitch)
   - Symmetric 2.38 mm pocket walls on a 16.0 x 12.0 mm universal core shank
   - Top horizontal-slot 8.30 deg cam-clamp wedge-bolt (2.60 mm / 2.40 mm 1-dot)
@@ -367,7 +367,7 @@ def main() -> None:
     PLATES_DIR.mkdir(parents=True, exist_ok=True)
     STL_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("\n=== OmniSlot v2 5-Carabiner Hook (REP Ares 2.0 / DIN 5299C) Validation ===")
+    print("\n=== OmniWall 5-Carabiner Hook (REP Ares 2.0 / DIN 5299C) Validation ===")
     asm = build_assembly()
     verify_carabiner_hook(asm)
 
@@ -400,19 +400,19 @@ def main() -> None:
     outputs = [
         (
             str(INDIVIDUAL_DIR / f"{CORE_LABEL}.3mf"),
-            "OmniSlot v2 - Carabiner Hook Core (Single, 5x REP Ares 2.0 / DIN 5299C)",
+            "OmniWall - Carabiner Hook Core (Single, 5x REP Ares 2.0 / DIN 5299C)",
             [ObjectSpec(CORE_LABEL, m["core"], peg_meta(), [(128.0, 128.0, CORE_HALF_W)])],
             peg_meta(),
         ),
         (
             str(PLATES_DIR / "carabiner_hook_single.3mf"),
-            "OmniSlot v2 - 5-Carabiner Hook Single Mount (incl. 2.40mm alternate)",
+            "OmniWall - 5-Carabiner Hook Single Mount (incl. 2.40mm alternate)",
             single_specs,
             peg_meta(),
         ),
         (
             str(PLATES_DIR / "carabiner_hook_pair.3mf"),
-            "OmniSlot v2 - 5-Carabiner Hook Pair (2 Mounts / 10x Carabiners + spare 2.40mm)",
+            "OmniWall - 5-Carabiner Hook Pair (2 Mounts / 10x Carabiners + spare 2.40mm)",
             pair_specs,
             peg_meta(),
         ),

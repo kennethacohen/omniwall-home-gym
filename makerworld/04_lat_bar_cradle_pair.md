@@ -1,6 +1,6 @@
-# Listing 04 — OmniSlot v2 Lat Pulldown Bar Cradle Pair
+# Listing 04 — OmniWall Lat Pulldown Bar Holder Pair
 
-- **Title:** `OmniSlot v2 Lat Pulldown Bar Cradle Pair (Zero-Pin OmniWall)`
+- **Title:** `OmniWall Lat Pulldown Bar Holder Pair`
 - **Subtitle:** `Deep Ø38 mm drop-in wall cradle pair for Ø32 mm cable bars — zero pins, zero screws, zero supports`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
@@ -9,7 +9,7 @@
 ## Photos to Upload (`docs/photos/`)
 1. `docs/photos/lat_bar_loaded.jpg` *(cover)*
 2. `docs/photos/lat_bar_unloaded.jpg`
-3. `docs/photos/omnislot_v2_wall_overview.jpg`
+3. `docs/photos/omniwall_home_gym_overview.jpg`
 
 ## Files to Upload
 - **Primary Print Profile (`.gcode.3mf`, 8 parts):** `makerworld/sliced_profiles/lat_bar_cradle_pair.gcode.3mf` (source: `models/plates/lat_bar_cradle_pair.3mf`)
@@ -24,7 +24,7 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
 
 Single-seat drop-in wall cradle pair designed for **Lat Pulldown bars**:
 - **Deep `Ø38 mm` drop-in radius** clears `Ø32 mm` knurled cable bars cleanly straight from above.

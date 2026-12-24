@@ -1,13 +1,13 @@
-# Listing 01 — OmniSlot v2 Universal Base & Wedge Fit Test
+# Listing 01 — OmniWall Modular Mounting Base & Wedge Fit Test
 
-- **Title:** `OmniSlot v2 — Zero-Pin OmniWall Base & Wedge Fit Test (2-Row & 3-Row)`
+- **Title:** `OmniWall Modular Mounting Base & Wedge Fit Test`
 - **Subtitle:** `Tool-free, screw-free, pin-free modular anchor system for 18-ga OmniWall panels — test your powder-coat fit first!`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
 - **Tags:** `omniwall`, `home gym`, `gym storage`, `pegboard`, `petg`, `modular`, `zero hardware`, `no supports`, `wedge lock`, `fit test`
 
 ## Photos to Upload (`docs/photos/`)
-1. `docs/photos/omnislot_v2_wall_overview.jpg` *(cover)*
+1. `docs/photos/omniwall_home_gym_overview.jpg` *(cover)*
 2. `docs/photos/d_ring_hook_unloaded.jpg`
 3. `docs/photos/darko_shorty_unloaded.jpg`
 
@@ -29,11 +29,11 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System** Collection! Every attachment in the collection uses these exact same universal anchor cheeks and horizontal cam-clamp wedge-bolts.
+Part of the **OmniWall Home Gym Mounts** Collection! Every attachment in the collection uses these exact same universal anchor cheeks and horizontal cam-clamp wedge-bolts.
 
-OmniSlot v2 is a **zero-pin, zero-screw, zero-support** modular mounting system designed for **18-gauge (`1.20–1.70 mm` powder-coated) OmniWall** steel panels with `1.000"` (`25.4 mm`) slot spacing.
+This is a **zero-pin, zero-screw, zero-support** modular mounting system designed for **18-gauge (`1.20–1.70 mm` powder-coated) OmniWall** steel panels with `1.000"` (`25.4 mm`) slot spacing.
 
-Instead of fragile round-hole pegboard pins or screws, every OmniSlot v2 mount uses:
+Instead of fragile round-hole pegboard pins or screws, every mount in the collection uses:
 - **Twin flat-printed anchor cheeks** (`2-row` = 4 V-hooks, `3-row` = 6 V-hooks) with continuous PETG perimeters along the load path
 - **An `8.30°` horizontal cam-clamp wedge-bolt** that slides through the top horizontal OmniWall slot (`Y = +38.10 mm`) to pull the mount dead flush with zero wobble
 
@@ -42,6 +42,6 @@ Use this **Wedge Fit Test** to check whether your panel's powder coat prefers th
 The 2-row and 3-row cheeks + wedges are also provided individually for building custom attachments — full pure-Python stdlib CAD source is available on GitHub: https://github.com/kennethacohen/omniwall-home-gym
 
 ## Assembly Steps
-1. Snap one Left and one Right anchor cheek into any OmniSlot v2 core's `1.000"`-pitch pockets.
+1. Snap one Left and one Right anchor cheek into any attachment core's `1.000"`-pitch pockets.
 2. Hook all vertical V-hooks into adjacent OmniWall vertical slot columns and drop fully onto the slot bottoms.
 3. Insert the wedge-bolt from the left through the top H-slot and slide right until firm and flush.

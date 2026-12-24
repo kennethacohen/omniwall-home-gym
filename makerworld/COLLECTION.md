@@ -1,6 +1,6 @@
-# MakerWorld Collection — OmniSlot v2 Home Gym System
+# MakerWorld Collection — OmniWall Home Gym Mounts
 
-**Collection Title:** `OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System`  
+**Collection Title:** `OmniWall Home Gym Mounts`  
 **Recommended License:** **CC BY-SA 4.0** (matches `LICENSE-MODELS` on GitHub)  
 **GitHub Source & CAD:** `https://github.com/kennethacohen/omniwall-home-gym`
 
@@ -8,16 +8,16 @@
 
 ## Collection Structure (7 Independent Searchable Models)
 
-Every piece is published as its **own searchable MakerWorld model** so gym owners searching for specific equipment (`"REP Ares"`, `"Darko Shorty"`, `"Lat Pulldown"`, `"Bells of Steel"`, `"Glute Roller"`, `"REP Genesis"`, `"OmniWall"`) find the exact mount they need — all grouped into this single **OmniSlot v2** Collection because they share the same universal anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt.
+Every piece is published as its **own searchable MakerWorld model** so gym owners searching for specific equipment (`"REP Ares"`, `"Darko Shorty"`, `"Lat Pulldown"`, `"Bells of Steel"`, `"Glute Roller"`, `"REP Genesis"`, `"OmniWall"`) find the exact mount they need — all grouped into this single **OmniWall Home Gym Mounts** Collection because they share the same universal anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt.
 
 | # | Listing File | Primary Print Profile (`.gcode.3mf`, sliced locally) | Hero Photos (`docs/photos/`) |
 | :---: | :--- | :--- | :--- |
-| 1 | [01_universal_base_and_wedge_fit_test.md](01_universal_base_and_wedge_fit_test.md) | `wedge_fit_test_pair.gcode.3mf` | `omnislot_v2_wall_overview.jpg`, `d_ring_hook_unloaded.jpg`, `darko_shorty_unloaded.jpg` |
-| 2 | [02_dual_bay_d_ring_hook.md](02_dual_bay_d_ring_hook.md) | `d_ring_dual_bay_hook.gcode.3mf` | `d_ring_hook_loaded.jpg`, `d_ring_hook_unloaded.jpg`, `omnislot_v2_wall_overview.jpg` |
-| 3 | [03_5_carabiner_hook_rep_ares.md](03_5_carabiner_hook_rep_ares.md) | `carabiner_hook_single.gcode.3mf` + `carabiner_hook_pair.gcode.3mf` | `carabiner_hook_loaded_5x.jpg`, `carabiner_hook_divots_closeup.jpg`, `omnislot_v2_wall_overview.jpg` |
-| 4 | [04_lat_bar_cradle_pair.md](04_lat_bar_cradle_pair.md) | `lat_bar_cradle_pair.gcode.3mf` | `lat_bar_loaded.jpg`, `lat_bar_unloaded.jpg`, `omnislot_v2_wall_overview.jpg` |
-| 5 | [05_darko_shorty_cradle_pair.md](05_darko_shorty_cradle_pair.md) | `darko_shorty_cradle_pair.gcode.3mf` | `darko_shorty_loaded.jpg`, `darko_shorty_unloaded.jpg`, `omnislot_v2_wall_overview.jpg` |
-| 6 | [06_bells_of_steel_glute_roller_3row.md](06_bells_of_steel_glute_roller_3row.md) | `glute_roller_3row_pair.gcode.3mf` | `glute_roller_loaded.jpg`, `omnislot_v2_wall_overview.jpg`, `lat_bar_unloaded.jpg` |
-| 7 | [07_rep_genesis_barbell_jack_pair.md](07_rep_genesis_barbell_jack_pair.md) | `rep_barbell_jack_pair.gcode.3mf` | `rep_genesis_jack_loaded.jpg`, `omnislot_v2_wall_overview.jpg`, `lat_bar_unloaded.jpg` |
+| 1 | [01_universal_base_and_wedge_fit_test.md](01_universal_base_and_wedge_fit_test.md) | `wedge_fit_test_pair.gcode.3mf` | `omniwall_home_gym_overview.jpg`, `d_ring_hook_unloaded.jpg`, `darko_shorty_unloaded.jpg` |
+| 2 | [02_dual_bay_d_ring_hook.md](02_dual_bay_d_ring_hook.md) | `d_ring_dual_bay_hook.gcode.3mf` | `d_ring_hook_loaded.jpg`, `d_ring_hook_unloaded.jpg`, `omniwall_home_gym_overview.jpg` |
+| 3 | [03_5_carabiner_hook_rep_ares.md](03_5_carabiner_hook_rep_ares.md) | `carabiner_hook_single.gcode.3mf` + `carabiner_hook_pair.gcode.3mf` | `carabiner_hook_loaded_5x.jpg`, `carabiner_hook_divots_closeup.jpg`, `omniwall_home_gym_overview.jpg` |
+| 4 | [04_lat_bar_cradle_pair.md](04_lat_bar_cradle_pair.md) | `lat_bar_cradle_pair.gcode.3mf` | `lat_bar_loaded.jpg`, `lat_bar_unloaded.jpg`, `omniwall_home_gym_overview.jpg` |
+| 5 | [05_darko_shorty_cradle_pair.md](05_darko_shorty_cradle_pair.md) | `darko_shorty_cradle_pair.gcode.3mf` | `darko_shorty_loaded.jpg`, `darko_shorty_unloaded.jpg`, `omniwall_home_gym_overview.jpg` |
+| 6 | [06_bells_of_steel_glute_roller_3row.md](06_bells_of_steel_glute_roller_3row.md) | `glute_roller_3row_pair.gcode.3mf` | `glute_roller_loaded.jpg`, `omniwall_home_gym_overview.jpg`, `lat_bar_unloaded.jpg` |
+| 7 | [07_rep_genesis_barbell_jack_pair.md](07_rep_genesis_barbell_jack_pair.md) | `rep_barbell_jack_pair.gcode.3mf` | `rep_genesis_jack_loaded.jpg`, `omniwall_home_gym_overview.jpg`, `lat_bar_unloaded.jpg` |
 
 *(Sliced `.gcode.3mf` Print Profiles live locally in `makerworld/sliced_profiles/` and are gitignored so the GitHub repo stays compact. All source `.3mf` plates and `.stl` files live in `models/`.)*

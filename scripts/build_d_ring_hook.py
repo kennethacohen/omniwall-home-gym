@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OmniSlot v2 Universal Base Parts & Dual-Bay D-Ring / Bar Cradle Hook.
+"""OmniWall Universal Base Parts & Dual-Bay D-Ring / Bar Cradle Hook.
 
 Builds and exports:
   - Universal base parts (individual .3mf + .stl):
@@ -65,7 +65,7 @@ NOSE_CY = 8.00                   # Top lip = 8.0 + 6.5 = +14.50 mm (+20.0 mm abo
 
 
 def build_d_ring_bar_core() -> Tuple[MeshBuilder, float, float]:
-    """Build the protruding dual-bay contour and mount onto the OmniSlot v2 shank."""
+    """Build the protruding dual-bay contour and mount onto the universal OmniWall shank."""
     y_bot = cheek_y_bot(ROWS)
     nose_a0 = -0.68
     nose_a1 = 2.40
@@ -187,7 +187,7 @@ def main() -> None:
     wedge_260 = build_horizontal_wedge_bolt(WEDGE_BLADE_STD, tactile_dots=0)
     wedge_240 = build_horizontal_wedge_bolt(WEDGE_BLADE_TIGHT, tactile_dots=1)
 
-    print("=== OmniSlot v2 Core Base & Dual-Bay D-Ring Hook Validation ===")
+    print("=== OmniWall Base & Dual-Bay D-Ring Hook Validation ===")
     verify_base_and_core(
         core, core_y_mid, core_z_mid, cheek_2l, cheek_2r, wedge_260, wedge_240,
         rows=ROWS, core_label="d_ring_dual_bay_core",
@@ -198,13 +198,13 @@ def main() -> None:
     proj_template = build_a1_petg_project_settings()
 
     individual_parts: Sequence[Tuple[str, str, MeshBuilder, dict, float]] = [
-        ("01_anchor_cheek_2row_left", "OmniSlot v2 - Universal Anchor Cheek Left (2-Row, 2x 2.60mm V-Hooks)", cheek_2l, peg_meta(), CHEEK_MZ_HALF),
-        ("02_anchor_cheek_2row_right", "OmniSlot v2 - Universal Anchor Cheek Right (2-Row, 2x 2.60mm V-Hooks)", cheek_2r, peg_meta(), CHEEK_MZ_HALF),
-        ("03_anchor_cheek_3row_left", "OmniSlot v2 - Heavy-Duty Anchor Cheek Left (3-Row, 3x 2.60mm V-Hooks)", cheek_3l, peg_meta(), CHEEK_MZ_HALF),
-        ("04_anchor_cheek_3row_right", "OmniSlot v2 - Heavy-Duty Anchor Cheek Right (3-Row, 3x 2.60mm V-Hooks)", cheek_3r, peg_meta(), CHEEK_MZ_HALF),
-        ("05_wedge_bolt_260_standard", "OmniSlot v2 - Horizontal H-Slot Wedge-Bolt 2.60mm (Standard)", wedge_260, pin_meta(), WEDGE_MZ_HALF),
-        ("06_wedge_bolt_240_tight_1dot", "OmniSlot v2 - Horizontal H-Slot Wedge-Bolt 2.40mm (Tight-Coat, 1 Dot)", wedge_240, pin_meta(), WEDGE_MZ_HALF),
-        ("d_ring_dual_bay_core", "OmniSlot v2 - Dual-Bay Core (D-Ring Pair & Ø32mm Bar Cradle)", core, peg_meta(), CORE_HALF_W),
+        ("01_anchor_cheek_2row_left", "OmniWall - Universal Anchor Cheek Left (2-Row, 2x 2.60mm V-Hooks)", cheek_2l, peg_meta(), CHEEK_MZ_HALF),
+        ("02_anchor_cheek_2row_right", "OmniWall - Universal Anchor Cheek Right (2-Row, 2x 2.60mm V-Hooks)", cheek_2r, peg_meta(), CHEEK_MZ_HALF),
+        ("03_anchor_cheek_3row_left", "OmniWall - Heavy-Duty Anchor Cheek Left (3-Row, 3x 2.60mm V-Hooks)", cheek_3l, peg_meta(), CHEEK_MZ_HALF),
+        ("04_anchor_cheek_3row_right", "OmniWall - Heavy-Duty Anchor Cheek Right (3-Row, 3x 2.60mm V-Hooks)", cheek_3r, peg_meta(), CHEEK_MZ_HALF),
+        ("05_wedge_bolt_260_standard", "OmniWall - Horizontal H-Slot Wedge-Bolt 2.60mm (Standard)", wedge_260, pin_meta(), WEDGE_MZ_HALF),
+        ("06_wedge_bolt_240_tight_1dot", "OmniWall - Horizontal H-Slot Wedge-Bolt 2.40mm (Tight-Coat, 1 Dot)", wedge_240, pin_meta(), WEDGE_MZ_HALF),
+        ("d_ring_dual_bay_core", "OmniWall - Dual-Bay Core (D-Ring Pair & Ø32mm Bar Cradle)", core, peg_meta(), CORE_HALF_W),
     ]
 
     for stem, _, mesh, _, z_shift in individual_parts:
@@ -221,7 +221,7 @@ def main() -> None:
     outputs: List[Tuple[str, str, Sequence[ObjectSpec], dict]] = [
         (
             str(PLATES_DIR / "wedge_fit_test_pair.3mf"),
-            "OmniSlot v2 - Horizontal Wedge Fit Test (2.60mm Standard & 2.40mm 1-Dot Tight)",
+            "OmniWall - Horizontal Wedge Fit Test (2.60mm Standard & 2.40mm 1-Dot Tight)",
             [
                 ObjectSpec("standard_260", wedge_260, pin_meta(), [(106.0, 128.0, WEDGE_MZ_HALF)]),
                 ObjectSpec("dot_240", wedge_240, pin_meta(), [(150.0, 128.0, WEDGE_MZ_HALF)]),
@@ -230,7 +230,7 @@ def main() -> None:
         ),
         (
             str(PLATES_DIR / "d_ring_dual_bay_hook.3mf"),
-            "OmniSlot v2 - Dual-Bay D-Ring & Cable Attachment Hook",
+            "OmniWall - Dual-Bay D-Ring & Cable Attachment Hook",
             plate_specs,
             peg_meta(),
         ),

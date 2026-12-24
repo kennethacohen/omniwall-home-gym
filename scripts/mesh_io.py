@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pure Python 3 stdlib mesh builder, binary STL writer, and Bambu Studio .3MF exporter.
 
-Self-contained geometry and packaging helpers for the OmniSlot v2 modular OmniWall
+Self-contained geometry and packaging helpers for the modular OmniWall
 system. Requires no external pip packages and no local Bambu Studio installation.
 """
 
@@ -569,7 +569,7 @@ def write_3mf(
         ' <metadata name="Application">BambuStudio-02.00.00.00</metadata>',
         ' <metadata name="BambuStudio:3mfVersion">1</metadata>',
         f' <metadata name="Title">{title_text}</metadata>',
-        ' <metadata name="Description">OmniSlot v2 - Modular Slot-Only OmniWall Home Gym System (PETG, zero pins, zero hardware)</metadata>',
+        ' <metadata name="Description">OmniWall Home Gym Mounts - Modular Slot-Only System (PETG, zero pins, zero hardware)</metadata>',
         ' <resources>',
     ]
     for idx, (mesh_id, comp_id, inst_name, _, _, _) in enumerate(flat_items):
@@ -669,7 +669,7 @@ def write_binary_stl(
     if z_shift is None:
         z_shift = -min(v[2] for v in mesh.verts)
     shifted = [(v[0], v[1], v[2] + z_shift) for v in mesh.verts]
-    header = f"OmniSlot v2 - {label}".encode("ascii", errors="replace")[:80].ljust(80, b" ")
+    header = f"OmniWall - {label}".encode("ascii", errors="replace")[:80].ljust(80, b" ")
     with out.open("wb") as f:
         f.write(header)
         f.write(struct.pack("<I", len(mesh.tris)))

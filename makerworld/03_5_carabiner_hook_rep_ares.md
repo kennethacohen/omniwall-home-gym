@@ -1,6 +1,6 @@
-# Listing 03 — OmniSlot v2 5-Carabiner Hook (REP Ares 2.0 / DIN 5299C)
+# Listing 03 — OmniWall 5-Carabiner Hook (REP Ares 2.0)
 
-- **Title:** `OmniSlot v2 5-Carabiner Hook — REP Ares 2.0 / DIN 5299C (Zero-Pin OmniWall)`
+- **Title:** `OmniWall 5-Carabiner Hook (REP Ares 2.0)`
 - **Subtitle:** `Single or pair plate — beveled 11.2 mm crown with 5 subtle divots, zero pins, zero hardware, zero supports`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
@@ -9,7 +9,7 @@
 ## Photos to Upload (`docs/photos/`)
 1. `docs/photos/carabiner_hook_loaded_5x.jpg` *(cover)*
 2. `docs/photos/carabiner_hook_divots_closeup.jpg`
-3. `docs/photos/omnislot_v2_wall_overview.jpg`
+3. `docs/photos/omniwall_home_gym_overview.jpg`
 
 ## Files to Upload
 - **Print Profile 1 — Single Mount (+ 2.40 mm alt):** `makerworld/sliced_profiles/carabiner_hook_single.gcode.3mf` (source: `models/plates/carabiner_hook_single.3mf`)
@@ -25,7 +25,7 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
 
 Dedicated **5-carabiner wall hook** sized cleanly for **REP Ares 2.0 / DIN 5299C** snap hooks and cable-machine carabiners:
 - **5 subtle circular-arc divots** (`1.0 mm` deep along a `70 mm` sloped saddle) keep carabiners neatly spaced and quiet instead of sliding together.

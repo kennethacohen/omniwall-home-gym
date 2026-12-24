@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Universal modular base standard for the OmniSlot v2 (slot-only) system.
+"""Universal modular base standard for the slot-only OmniWall home gym system.
 
 Zero round-hole pins, zero supports, continuous-filament PETG construction.
-Shared anchor interface across all OmniSlot v2 attachments (D-rings, carabiner
+Shared anchor interface across all OmniWall home gym attachments (D-rings, carabiner
 hooks, lat bar cradles, Darko Shorty cradles, and heavy-duty 3-row mounts):
   - Twin left/right anchor cheeks with 2*rows integral 2.60 mm vertical-slot hooks
     on exact 1.000" (25.400 mm) pitch (X = +-12.70 mm, rows at 0, +25.4, ...).

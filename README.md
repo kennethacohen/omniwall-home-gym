@@ -1,10 +1,10 @@
-# OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System
+# OmniWall Home Gym Mounts
 
 A **slot-only, zero-hardware, 3D-printable PETG storage system** built specifically for **18-gauge (`~1.20–1.70 mm` powder-coated) OmniWall** steel panels with `1.000"` (`25.4 mm`) vertical/horizontal slot spacing.
 
-![OmniSlot v2 modular mounts installed on an OmniWall home gym panel](docs/photos/omnislot_v2_wall_overview.jpg)
+![Modular mounts installed on an OmniWall home gym panel](docs/photos/omniwall_home_gym_overview.jpg)
 
-Every mount in the OmniSlot v2 ecosystem shares the same universal interlocking interface:
+Every mount in this collection shares the same universal OmniWall interlocking interface:
 
 - **Zero round-hole pins** — avoids the tight tolerance failures and snapping prongs of printed pegboard pins.
 - **Zero metal fasteners** — no screws, bolts, nuts, or heat-set inserts.
@@ -21,9 +21,9 @@ Every mount in the OmniSlot v2 ecosystem shares the same universal interlocking 
 | :---: | :---: |
 | ![5-Carabiner Hook loaded with 5 snap hooks](docs/photos/carabiner_hook_loaded_5x.jpg) | ![Dual-Bay D-Ring Hook loaded with D-handles](docs/photos/d_ring_hook_loaded.jpg) |
 | **Darko Shorty Bar Cradles (Left & Right)** | **Lat Pulldown Bar Cradles** |
-| ![Darko Shorty bar seated in arched OmniSlot v2 cradles](docs/photos/darko_shorty_loaded.jpg) | ![Lat pulldown bar seated in OmniSlot v2 cradles](docs/photos/lat_bar_loaded.jpg) |
+| ![Darko Shorty bar seated in arched OmniWall cradles](docs/photos/darko_shorty_loaded.jpg) | ![Lat pulldown bar seated in OmniWall cradles](docs/photos/lat_bar_loaded.jpg) |
 | **Bells of Steel Glute Roller (3-Row Heavy-Duty)** | **REP × Kleva Genesis Barbell Jack Pair** |
-| ![Bells of Steel Glute Roller on 3-row OmniSlot v2 mounts](docs/photos/glute_roller_loaded.jpg) | ![REP x Kleva Genesis Barbell Jack on OmniSlot v2 shelves](docs/photos/rep_genesis_jack_loaded.jpg) |
+| ![Bells of Steel Glute Roller on 3-row OmniWall mounts](docs/photos/glute_roller_loaded.jpg) | ![REP x Kleva Genesis Barbell Jack on OmniWall shelves](docs/photos/rep_genesis_jack_loaded.jpg) |
 
 ---
 
@@ -43,7 +43,7 @@ All plates are laid out for a **256 × 256 mm** build plate (Bambu Lab A1 / P1S 
 
 ---
 
-## How OmniSlot v2 Works
+## How the Modular Mounting System Works
 
 1. **Universal `16.0 × 12.0 mm` Core Shank** — Every attachment core shares the same rounded rectangular pockets (`14.24 × 7.24 mm`, `R=1.60`, `2.38 mm` symmetric front/rear walls) on exact `1.000"` (`25.4 mm`) vertical pitch.
 2. **Twin Anchor Cheeks (`2-row` or `3-row`)** — Left and right outer cheek plates carry integral `2.60 mm`-thick vertical-slot hooks (`1.70 → 1.45 mm` self-wedging steel clamp) and `14.00 × 7.00 mm` inner tenons (`0.12 mm/side` clearance) that snap into the core pockets from either side.
@@ -90,13 +90,13 @@ python3 -B scripts/build_low_hangers.py jack 63.5 6 20 22 --output custom_shelf.
 python3 -B scripts/build_rep_jack.py --depth 63.5 --left 0 30.25 --right 160.25 190.5 --output custom_jack.3mf
 ```
 
-To design your own OmniSlot v2 attachment, pass a 2D protruding CCW profile starting/ending at `Z = 12.0 mm` to `omniwall_base.build_modular_core(protruding_ccw, rows=2)`.
+To design your own OmniWall attachment, pass a 2D protruding CCW profile starting/ending at `Z = 12.0 mm` to `omniwall_base.build_modular_core(protruding_ccw, rows=2)`.
 
 ---
 
 ## MakerWorld Collection Staging
 
-Ready-to-paste copy for all **7 independent searchable listings** in the shared **OmniSlot v2** MakerWorld Collection lives in [`makerworld/COLLECTION.md`](makerworld/COLLECTION.md).
+Ready-to-paste copy for all **7 independent searchable listings** in the shared **OmniWall Home Gym Mounts** MakerWorld Collection lives in [`makerworld/COLLECTION.md`](makerworld/COLLECTION.md).
 
 ---
 

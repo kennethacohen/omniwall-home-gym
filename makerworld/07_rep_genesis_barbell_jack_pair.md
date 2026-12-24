@@ -1,6 +1,6 @@
-# Listing 07 — OmniSlot v2 REP × Kleva Genesis Barbell Jack Pair
+# Listing 07 — OmniWall REP x Kleva Genesis Barbell Jack Mount
 
-- **Title:** `OmniSlot v2 REP x Kleva Genesis Barbell Jack Wall Mount (Zero-Pin OmniWall)`
+- **Title:** `OmniWall REP x Kleva Genesis Barbell Jack Mount`
 - **Subtitle:** `Paired drop-in shelves at 6" (152.4 mm) pitch — zero pins, zero hardware, zero supports`
 - **Category:** `Sport & Outdoor` → `Fitness`
 - **License:** `CC BY-SA 4.0`
@@ -8,7 +8,7 @@
 
 ## Photos to Upload (`docs/photos/`)
 1. `docs/photos/rep_genesis_jack_loaded.jpg` *(cover)*
-2. `docs/photos/omnislot_v2_wall_overview.jpg`
+2. `docs/photos/omniwall_home_gym_overview.jpg`
 3. `docs/photos/lat_bar_unloaded.jpg`
 
 ## Files to Upload
@@ -24,7 +24,7 @@
 
 ## Ready-to-Paste Description
 
-Part of the **OmniSlot v2 — Zero-Pin Modular OmniWall Home Gym System** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
+Part of the **OmniWall Home Gym Mounts** Collection! Shares the same universal 2-row anchor cheeks and `8.30°` horizontal cam-clamp wedge-bolt as every other mount in the collection.
 
 Paired drop-in wall shelves wall-mounted and verified for the **REP × Kleva Genesis Barbell Jack** (broad foot up, handle down):
 - **Mount spacing:** `6` whole-inch intervals (**`152.4 mm` / `6.0"` center-to-center**).
