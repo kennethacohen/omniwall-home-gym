@@ -21,3 +21,6 @@ Every piece is published as its **own searchable MakerWorld model** so gym owner
 | 7 | [07_rep_genesis_barbell_jack_pair.md](07_rep_genesis_barbell_jack_pair.md) | `rep_barbell_jack_pair.gcode.3mf` | `rep_genesis_jack_loaded.jpg`, `omniwall_home_gym_overview.jpg`, `lat_bar_unloaded.jpg` |
 
 *(Sliced `.gcode.3mf` Print Profiles live locally in `makerworld/sliced_profiles/` and are gitignored so the GitHub repo stays compact. All source `.3mf` plates and `.stl` files live in `models/`.)*
+
+
+*(Each listing also includes 2 studio 4:3 3D CAD renders in `docs/renders/` uploaded to MakerWorld's **Model images** slot alongside the 3 real wall-mounted photos.)*

@@ -27,6 +27,22 @@ Every mount in this collection shares the same universal OmniWall interlocking i
 
 ---
 
+## 3D CAD Renders (Assembled & Exploded Views)
+
+Exact studio renders generated directly from the watertight pure-Python CAD geometry (`Dark Charcoal` = core arm, `Blue` = anchor cheeks, `Amber` = `2.60 mm` standard wedge, `Teal` = `2.40 mm` 1-dot tight-coat wedge):
+
+| Model | Assembled / Overview View | Exploded / Rear View |
+| :--- | :---: | :---: |
+| **Universal Mounting Base & Wedge Fit Test** | ![Base kit 3D render](docs/renders/01_base_kit_3d.png) | ![Base kit rear hooks 3D render](docs/renders/01_base_hooks_rear_3d.png) |
+| **Dual D-Ring & Cable Attachment Hook** | ![Dual D-ring assembled 3D render](docs/renders/02_d_ring_assembled_3d.png) | ![Dual D-ring exploded 3D render](docs/renders/02_d_ring_exploded_3d.png) |
+| **5-Carabiner Hook (DIN 5299C)** | ![5-Carabiner hook assembled 3D render](docs/renders/03_carabiner_assembled_3d.png) | ![5-Carabiner hook exploded 3D render](docs/renders/03_carabiner_exploded_3d.png) |
+| **Lat Pulldown Bar Holder Pair** | ![Lat bar holder pair assembled 3D render](docs/renders/04_lat_bar_assembled_3d.png) | ![Lat bar holder exploded 3D render](docs/renders/04_lat_bar_exploded_3d.png) |
+| **Darko Shorty/Longy Bar Holder Pair** | ![Darko Shorty/Longy assembled 3D render](docs/renders/05_darko_shorty_longy_assembled_3d.png) | ![Darko Shorty/Longy exploded 3D render](docs/renders/05_darko_shorty_longy_exploded_3d.png) |
+| **Bells of Steel Glute Roller Mount (3-Row)** | ![Glute Roller 3-row pair assembled 3D render](docs/renders/06_glute_roller_assembled_3d.png) | ![Glute Roller 3-row exploded 3D render](docs/renders/06_glute_roller_exploded_3d.png) |
+| **REP × Kleva Genesis Barbell Jack Mount** | ![REP Genesis Jack pair assembled 3D render](docs/renders/07_rep_jack_assembled_3d.png) | ![REP Genesis Jack exploded 3D render](docs/renders/07_rep_jack_exploded_3d.png) |
+
+---
+
 ## Model Catalog
 
 All plates are laid out for a **256 × 256 mm** build plate (Bambu Lab A1 / P1S / X1C / A1-compatible) with embedded **Generic PETG (`GFG99`)** per-object strength overrides. Flat-on-bed binary `.stl` files are provided for PrusaSlicer, OrcaSlicer, Cura, or custom layouts.

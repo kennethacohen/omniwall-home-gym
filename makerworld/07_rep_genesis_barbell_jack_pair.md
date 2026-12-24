@@ -11,6 +11,10 @@
 2. `docs/photos/omniwall_home_gym_overview.jpg`
 3. `docs/photos/lat_bar_unloaded.jpg`
 
+## 3D Model Images (`docs/renders/`)
+1. `docs/renders/07_rep_jack_assembled_3d.png`
+2. `docs/renders/07_rep_jack_exploded_3d.png`
+
 ## Files to Upload
 - **Primary Print Profile (`.gcode.3mf`, 8 parts):** `makerworld/sliced_profiles/rep_barbell_jack_pair.gcode.3mf` (source: `models/plates/rep_barbell_jack_pair.3mf`)
 - **Raw Model Files:** `models/stl/rep_barbell_jack_core.stl` · `models/individual/rep_barbell_jack_core.3mf` (print 2×; pairs with 2-row cheeks & `2.60 mm` wedges)

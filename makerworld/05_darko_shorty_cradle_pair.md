@@ -11,6 +11,10 @@
 2. `docs/photos/darko_shorty_unloaded.jpg`
 3. `docs/photos/omniwall_home_gym_overview.jpg`
 
+## 3D Model Images (`docs/renders/`)
+1. `docs/renders/05_darko_shorty_longy_assembled_3d.png`
+2. `docs/renders/05_darko_shorty_longy_exploded_3d.png`
+
 ## Files to Upload
 - **Primary Print Profile (`.gcode.3mf`, 8 parts):** `makerworld/sliced_profiles/darko_shorty_cradle_pair.gcode.3mf` (source: `models/plates/darko_shorty_cradle_pair.3mf`)
 - **Raw Model Files:**

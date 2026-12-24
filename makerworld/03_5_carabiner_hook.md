@@ -11,6 +11,10 @@
 2. `docs/photos/carabiner_hook_divots_closeup.jpg`
 3. `docs/photos/omniwall_home_gym_overview.jpg`
 
+## 3D Model Images (`docs/renders/`)
+1. `docs/renders/03_carabiner_assembled_3d.png`
+2. `docs/renders/03_carabiner_exploded_3d.png`
+
 ## Files to Upload
 - **Print Profile 1 — Single Mount (+ 2.40 mm alt):** `makerworld/sliced_profiles/carabiner_hook_single.gcode.3mf` (source: `models/plates/carabiner_hook_single.3mf`)
 - **Print Profile 2 — Pair (2 Mounts / 10 Carabiners + spare 2.40 mm):** `makerworld/sliced_profiles/carabiner_hook_pair.gcode.3mf` (source: `models/plates/carabiner_hook_pair.3mf`)

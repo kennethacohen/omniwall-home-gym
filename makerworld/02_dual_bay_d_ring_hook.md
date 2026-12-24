@@ -11,6 +11,10 @@
 2. `docs/photos/d_ring_hook_unloaded.jpg`
 3. `docs/photos/omniwall_home_gym_overview.jpg`
 
+## 3D Model Images (`docs/renders/`)
+1. `docs/renders/02_d_ring_assembled_3d.png`
+2. `docs/renders/02_d_ring_exploded_3d.png`
+
 ## Files to Upload
 - **Primary Print Profile (`.gcode.3mf`):** `makerworld/sliced_profiles/d_ring_dual_bay_hook.gcode.3mf` (source: `models/plates/d_ring_dual_bay_hook.3mf`)
 - **Raw Model Files:** `models/stl/d_ring_dual_bay_core.stl` · `models/individual/d_ring_dual_bay_core.3mf`

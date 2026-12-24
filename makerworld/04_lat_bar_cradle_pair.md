@@ -11,6 +11,10 @@
 2. `docs/photos/lat_bar_unloaded.jpg`
 3. `docs/photos/omniwall_home_gym_overview.jpg`
 
+## 3D Model Images (`docs/renders/`)
+1. `docs/renders/04_lat_bar_assembled_3d.png`
+2. `docs/renders/04_lat_bar_exploded_3d.png`
+
 ## Files to Upload
 - **Primary Print Profile (`.gcode.3mf`, 8 parts):** `makerworld/sliced_profiles/lat_bar_cradle_pair.gcode.3mf` (source: `models/plates/lat_bar_cradle_pair.3mf`)
 - **Raw Model Files:** `models/stl/lat_bar_cradle_core.stl` · `models/individual/lat_bar_cradle_core.3mf` (print 2×; pairs with 2-row cheeks & `2.60 mm` wedges)

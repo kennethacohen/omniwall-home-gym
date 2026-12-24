@@ -11,6 +11,10 @@
 2. `docs/photos/d_ring_hook_unloaded.jpg`
 3. `docs/photos/darko_shorty_unloaded.jpg`
 
+## 3D Model Images (`docs/renders/`)
+1. `docs/renders/01_base_kit_3d.png`
+2. `docs/renders/01_base_hooks_rear_3d.png`
+
 ## Files to Upload
 - **Primary Print Profile (`.gcode.3mf`):** `makerworld/sliced_profiles/wedge_fit_test_pair.gcode.3mf` (source: `models/plates/wedge_fit_test_pair.3mf`)
 - **Raw Model Files (`.stl` / `.3mf`):**
