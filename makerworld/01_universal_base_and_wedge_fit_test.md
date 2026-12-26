@@ -7,9 +7,11 @@
 - **Tags:** `omniwall`, `home gym`, `gym storage`, `pegboard`, `petg`, `modular`, `zero hardware`, `no supports`, `wedge lock`, `fit test`
 
 ## Photos to Upload (`docs/photos/`)
-1. `docs/photos/omniwall_home_gym_overview.jpg` *(cover)*
-2. `docs/photos/d_ring_hook_unloaded.jpg`
-3. `docs/photos/darko_shorty_unloaded.jpg`
+- **Cover (4:3 & 3:4):** `docs/photos/d_ring_hook_unloaded.jpg`
+- **Real life photos (3):**
+  1. `docs/photos/base_wedge_closeup.jpg`
+  2. `docs/photos/darko_shorty_unloaded.jpg`
+  3. `docs/photos/lat_bar_unloaded.jpg`
 
 ## 3D Model Images (`docs/renders/`)
 1. `docs/renders/01_base_kit_3d.png`

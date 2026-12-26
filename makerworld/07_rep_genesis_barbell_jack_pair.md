@@ -7,9 +7,11 @@
 - **Tags:** `omniwall`, `rep fitness`, `kleva`, `genesis jack`, `barbell jack`, `deadlift jack`, `home gym`, `petg`, `no supports`, `modular`
 
 ## Photos to Upload (`docs/photos/`)
-1. `docs/photos/rep_genesis_jack_loaded.jpg` *(cover)*
-2. `docs/photos/omniwall_home_gym_overview.jpg`
-3. `docs/photos/lat_bar_unloaded.jpg`
+- **Cover (4:3 & 3:4):** `docs/photos/rep_genesis_jack_front_clean.jpg`
+- **Real life photos (3):**
+  1. `docs/photos/rep_genesis_jack_side_angle.jpg`
+  2. `docs/photos/rep_genesis_jack_shelf_angle.jpg`
+  3. `docs/photos/rep_genesis_jack_loaded.jpg`
 
 ## 3D Model Images (`docs/renders/`)
 1. `docs/renders/07_rep_jack_assembled_3d.png`

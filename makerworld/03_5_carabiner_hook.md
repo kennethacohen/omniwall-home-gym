@@ -7,9 +7,11 @@
 - **Tags:** `omniwall`, `gym storage`, `carabiner`, `snap hook`, `din 5299c`, `home gym`, `cable machine`, `petg`, `no supports`, `modular`
 
 ## Photos to Upload (`docs/photos/`)
-1. `docs/photos/carabiner_hook_loaded_5x.jpg` *(cover)*
-2. `docs/photos/carabiner_hook_divots_closeup.jpg`
-3. `docs/photos/omniwall_home_gym_overview.jpg`
+- **Cover (4:3 & 3:4):** `docs/photos/carabiner_hook_loaded_5x.jpg`
+- **Real life photos (3):**
+  1. `docs/photos/carabiner_hook_divots_closeup.jpg`
+  2. `docs/photos/carabiner_5x_closeup.jpg`
+  3. `docs/photos/carabiner_crown_closeup.jpg`
 
 ## 3D Model Images (`docs/renders/`)
 1. `docs/renders/03_carabiner_assembled_3d.png`

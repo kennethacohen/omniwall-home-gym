@@ -117,7 +117,7 @@ Print directly on MakerWorld from the **[OmniWall Home Gym Mounts](https://maker
 - [OmniWall Modular Mounting Base & Wedge Fit Test](https://makerworld.com/en/models/3912613)
 - [OmniWall Dual D-Ring & Cable Attachment Hook](https://makerworld.com/en/models/3912618)
 - [OmniWall 5-Carabiner Hook](https://makerworld.com/en/models/3912619)
-- OmniWall Lat Pulldown Bar Holder Pair *(finishing MakerWorld verification)*
+- [OmniWall Lat Pulldown Bar Holder Pair](https://makerworld.com/en/models/3916966)
 - [OmniWall Darko Shorty/Longy Bar Holder Pair](https://makerworld.com/en/models/3912621)
 - [OmniWall Bells of Steel Glute Roller Mount](https://makerworld.com/en/models/3912631)
 - [OmniWall REP x Kleva Genesis Barbell Jack Mount](https://makerworld.com/en/models/3912629)

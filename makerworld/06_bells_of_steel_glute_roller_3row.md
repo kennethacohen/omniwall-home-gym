@@ -7,9 +7,11 @@
 - **Tags:** `omniwall`, `bells of steel`, `glute roller`, `nordic`, `home gym`, `heavy duty`, `petg`, `3-row`, `no hardware`, `modular`
 
 ## Photos to Upload (`docs/photos/`)
-1. `docs/photos/glute_roller_loaded.jpg` *(cover)*
-2. `docs/photos/omniwall_home_gym_overview.jpg`
-3. `docs/photos/lat_bar_unloaded.jpg`
+- **Cover (4:3 & 3:4):** `docs/photos/glute_roller_front_clean.jpg`
+- **Real life photos (3):**
+  1. `docs/photos/glute_roller_side_angle.jpg`
+  2. `docs/photos/glute_roller_mount_closeup.jpg`
+  3. `docs/photos/glute_roller_loaded.jpg`
 
 ## 3D Model Images (`docs/renders/`)
 1. `docs/renders/06_glute_roller_assembled_3d.png`

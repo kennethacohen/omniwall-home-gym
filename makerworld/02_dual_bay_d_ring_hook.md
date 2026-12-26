@@ -7,9 +7,11 @@
 - **Tags:** `omniwall`, `home gym`, `d-handle`, `cable attachment`, `lat bar`, `petg`, `gym storage`, `pegboard`, `no supports`, `modular`
 
 ## Photos to Upload (`docs/photos/`)
-1. `docs/photos/d_ring_hook_loaded.jpg` *(cover)*
-2. `docs/photos/d_ring_hook_unloaded.jpg`
-3. `docs/photos/omniwall_home_gym_overview.jpg`
+- **Cover (4:3 & 3:4):** `docs/photos/d_ring_hook_loaded.jpg`
+- **Real life photos (3):**
+  1. `docs/photos/d_ring_front_loaded.jpg`
+  2. `docs/photos/d_ring_cable_attachment_loaded.jpg`
+  3. `docs/photos/d_ring_hook_unloaded.jpg`
 
 ## 3D Model Images (`docs/renders/`)
 1. `docs/renders/02_d_ring_assembled_3d.png`

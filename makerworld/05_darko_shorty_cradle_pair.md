@@ -7,9 +7,11 @@
 - **Tags:** `omniwall`, `darko`, `darko shorty`, `home gym`, `cable bar`, `attachment storage`, `petg`, `no supports`, `modular`, `darko longy`
 
 ## Photos to Upload (`docs/photos/`)
-1. `docs/photos/darko_shorty_loaded.jpg` *(cover)*
-2. `docs/photos/darko_shorty_unloaded.jpg`
-3. `docs/photos/omniwall_home_gym_overview.jpg`
+- **Cover (4:3 & 3:4):** `docs/photos/darko_shorty_loaded.jpg`
+- **Real life photos (3):**
+  1. `docs/photos/darko_shorty_front_loaded.jpg`
+  2. `docs/photos/darko_shorty_cradle_closeup.jpg`
+  3. `docs/photos/darko_shorty_unloaded.jpg`
 
 ## 3D Model Images (`docs/renders/`)
 1. `docs/renders/05_darko_shorty_longy_assembled_3d.png`

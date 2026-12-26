@@ -7,9 +7,11 @@
 - **Tags:** `omniwall`, `lat pulldown`, `lat bar`, `home gym`, `cable bar`, `barbell storage`, `petg`, `no supports`, `modular`, `gym organization`
 
 ## Photos to Upload (`docs/photos/`)
-1. `docs/photos/lat_bar_loaded.jpg` *(cover)*
-2. `docs/photos/lat_bar_unloaded.jpg`
-3. `docs/photos/omniwall_home_gym_overview.jpg`
+- **Cover (4:3 & 3:4):** `docs/photos/lat_bar_loaded.jpg`
+- **Real life photos (3):**
+  1. `docs/photos/lat_bar_front_loaded.jpg`
+  2. `docs/photos/lat_bar_cradle_closeup.jpg`
+  3. `docs/photos/lat_bar_unloaded.jpg`
 
 ## 3D Model Images (`docs/renders/`)
 1. `docs/renders/04_lat_bar_assembled_3d.png`
